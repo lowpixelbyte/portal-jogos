@@ -40,7 +40,7 @@ UI = {
   "similar": "Similar games", "howto": "How to play", "categories": "Categories",
   "latest": "Latest releases", "popular": "Most played", "empty": "No games found.",
   "free_online": "Free Online Games", "new_games": "New games", "games_in": "Games in",
-  "about": "About", "privacy": "Privacy Policy", "terms": "Terms of Use", "contact": "Contact", "home": "Home", "free": "Free to play",
+  "about": "About", "privacy": "Privacy Policy", "terms": "Terms of Use", "contact": "Contact", "home": "Home", "free": "Free to play", "follow": "Follow LowPixelByte",
   "random": "Random game", "footer": "free browser games."},
  "es": {"desc": "Juega gratis en tu navegador: acción, puzzles, terror y aventura, sin descargas.",
   "search": "Buscar juegos...", "all": "Todos", "play": "▶ Jugar", "play_now": "▶ Jugar ahora", "play_online_free": "Jugar gratis online", "all_games": "Todos los juegos", "studio": "Estudio", "studio_games": "Juegos de LowPixelByte",
@@ -48,7 +48,7 @@ UI = {
   "similar": "Juegos similares", "howto": "Cómo jugar", "categories": "Categorías",
   "latest": "Últimos lanzamientos", "popular": "Más jugados", "empty": "No se encontraron juegos.",
   "free_online": "Juegos Gratis Online", "new_games": "Juegos nuevos", "games_in": "Juegos de",
-  "about": "Acerca de", "privacy": "Privacidad", "terms": "Términos de uso", "contact": "Contacto", "home": "Inicio", "free": "Gratis",
+  "about": "Acerca de", "privacy": "Privacidad", "terms": "Términos de uso", "contact": "Contacto", "home": "Inicio", "free": "Gratis", "follow": "Sigue a LowPixelByte",
   "random": "Juego aleatorio", "footer": "juegos gratis en el navegador."},
  "pt": {"desc": "Jogue grátis no navegador: ação, puzzle, terror e aventura, sem baixar nada.",
   "search": "Buscar jogo...", "all": "Todos", "play": "▶ Jogar", "play_now": "▶ Jogar agora", "play_online_free": "Jogar grátis online", "all_games": "Todos os jogos", "studio": "Estúdio", "studio_games": "Jogos da LowPixelByte",
@@ -56,7 +56,7 @@ UI = {
   "similar": "Jogos parecidos", "howto": "Como jogar", "categories": "Categorias",
   "latest": "Lançamentos", "popular": "Mais jogados", "empty": "Nenhum jogo encontrado.",
   "free_online": "Jogos Grátis Online", "new_games": "Novos jogos", "games_in": "Jogos de",
-  "about": "Sobre", "privacy": "Privacidade", "terms": "Termos de uso", "contact": "Contato", "home": "Início", "free": "Grátis",
+  "about": "Sobre", "privacy": "Privacidade", "terms": "Termos de uso", "contact": "Contato", "home": "Início", "free": "Grátis", "follow": "Siga a LowPixelByte",
   "random": "Jogo aleatório", "footer": "jogos grátis no navegador."},
  "de": {"desc": "Spiele kostenlos im Browser: Action, Puzzle, Horror und Abenteuer, ohne Downloads.",
   "search": "Spiele suchen...", "all": "Alle", "play": "▶ Spielen", "play_now": "▶ Jetzt spielen", "play_online_free": "Kostenlos online spielen", "all_games": "Alle Spiele", "studio": "Studio", "studio_games": "Spiele von LowPixelByte",
@@ -64,7 +64,7 @@ UI = {
   "similar": "Ähnliche Spiele", "howto": "So spielst du", "categories": "Kategorien",
   "latest": "Neueste Spiele", "popular": "Beliebteste Spiele", "empty": "Keine Spiele gefunden.",
   "free_online": "Kostenlose Online-Spiele", "new_games": "Neue Spiele", "games_in": "Spiele in",
-  "about": "Über uns", "privacy": "Datenschutz", "terms": "Nutzungsbedingungen", "contact": "Kontakt", "home": "Start", "free": "Kostenlos",
+  "about": "Über uns", "privacy": "Datenschutz", "terms": "Nutzungsbedingungen", "contact": "Kontakt", "home": "Start", "free": "Kostenlos", "follow": "Folge LowPixelByte",
   "random": "Zufälliges Spiel", "footer": "kostenlose Browserspiele."},
 }
 CAT_DESC = {
@@ -206,6 +206,9 @@ def main():
         return d or ""
     socials = studio.get("socials", [])
     featured = studio.get("featured", [])
+    def banners_html():
+        bs = "".join(f'<a class="cta-banner" href="{esc(b["url"])}" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="{esc(b["img"])}" alt="{esc(sl(b.get("alt")))}" width="1200" height="375"></a>' for b in studio.get("banners", []))
+        return f'<section class="cta-banners">{bs}</section>' if bs else ""
     for g in games:
         g.setdefault("slug", slugify(g["title"]))
         for k in ("description", "category", "cover", "url", "embed", "mobile", "instructions", "date_added"):
@@ -302,6 +305,7 @@ def main():
 <p class="empty-msg" hidden>{u['empty']}</p>
 {extra}
 {feat_sec}
+{f'<h2 class="section-title">{u["follow"]}</h2>' + banners_html() if banners_html() else ""}
 </main>
 <script>
 const q=document.querySelector('#q'),cards=[...document.querySelectorAll('#all-grid .card')],chips=[...document.querySelectorAll('.chip[data-cat]')],empty=document.querySelector('.empty-msg');
@@ -340,7 +344,7 @@ chips.forEach(b=>b.onclick=()=>{{chips.forEach(x=>x.classList.remove('active'));
 <p class="desc">{esc(loc(g, "description", lang))}{on_pg}</p><span class="cat">{esc(cat_label(g["category"], lang))}</span>{mob}</section>
 <section class="game-meta"><a class="meta-chip" href="{prefix}/category/{slugify(g["category"])}/">{esc(cat_label(g["category"], lang))}</a><span class="meta-chip">{esc(u["free"])}</span><a class="meta-chip" href="{prefix}/studio/">{esc(site["title"])}</a></section>
 <div class="game-toolbar">{f'<button type="button" class="tool-btn" id="game-fs">⛶ {esc(u["play_now"].replace("▶ ", ""))} / Fullscreen</button>' if embed_src else ""}<a class="tool-btn" href="{prefix}/studio/">← {esc(site["title"])}</a></div>
-{play}{how}{devref}<h2>{u['similar']}</h2><section class="related grid">{rel}</section></main>"""
+{play}{how}{devref}{banners_html()}<h2>{u['similar']}</h2><section class="related grid">{rel}</section></main>"""
             pg_url = f"{prefix}/game/{g['slug']}/"
             game_ld = {"@type": ["VideoGame", "WebApplication"], "@id": url_for(base, pg_url) + "#game",
                 "name": g["title"], "description": _meta(loc(g, "description", lang), 300), "url": url_for(base, pg_url),
@@ -396,6 +400,7 @@ chips.forEach(b=>b.onclick=()=>{{chips.forEach(x=>x.classList.remove('active'));
 <div class="press-kit"><h2>Press kit</h2><p>LowPixelByte · Brazil</p><p><a href="https://github.com/lowpixelbyte" target="_blank" rel="me noopener">github.com/lowpixelbyte</a></p><p><a href="{prefix}/contact/">{esc(u['contact'])}</a></p></div></section>
 <h2>{esc(u['studio_games'])}</h2><section class="featured-grid">{"".join(fcards)}</section>
 <h2>{esc(u['studio'])} online</h2><div class="platforms">{soc_html}</div>
+{f'<h2>{u["follow"]}</h2>' + banners_html() if banners_html() else ""}
 </main>"""
             emit("studio/index.html", f"{site['title']} — {u['studio']}", sl(studio.get('tagline')), sb,
                  ldjson({"@context": "https://schema.org", "@type": "AboutPage", "name": f"{site['title']} — {u['studio']}",

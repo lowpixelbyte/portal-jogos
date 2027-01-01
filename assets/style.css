@@ -892,3 +892,12 @@ a.meta-chip:hover, a.meta-chip:focus-visible { background: #fff; color: #000; }
   .topbar .topnav a:hover, .topbar .topnav a:active,
   .card-big:hover > img { transform: none; }
 }
+
+/* ---------- Banners CTA (Steam / IndieDB) ---------- */
+.cta-banners { display: grid; grid-template-columns: 1fr; gap: .9rem; margin: 1.2rem 0; }
+.cta-banner { display: block; line-height: 0; border: 3px solid #fff; background: #000; box-shadow: 5px 5px 0 #000; transition: transform .12s steps(3), box-shadow .12s steps(3); }
+.cta-banner img { display: block; width: 100%; height: auto; aspect-ratio: 1740 / 544; object-fit: cover; }
+.cta-banner:hover, .cta-banner:focus-visible { transform: translate(-3px, -3px); box-shadow: 8px 8px 0 #fff; }
+.cta-banner:focus-visible { outline: 3px solid #000; outline-offset: 3px; }
+@media (min-width: 760px) { .cta-banners { grid-template-columns: 1fr 1fr; } }
+@media (prefers-reduced-motion: reduce) { .cta-banner { transition: none; } .cta-banner:hover, .cta-banner:focus-visible { transform: none; } }

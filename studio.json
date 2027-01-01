@@ -276,5 +276,29 @@
       }
     }
   ],
-  "extraSocials": []
+  "extraSocials": [],
+  "banners": [
+    {
+      "id": "steam",
+      "img": "/assets/showcase/steam-banner.webp",
+      "url": "https://store.steampowered.com/developer/lowpixelbyte",
+      "alt": {
+        "en": "Follow LowPixelByte on Steam",
+        "es": "Sigue a LowPixelByte en Steam",
+        "pt": "Siga a LowPixelByte na Steam",
+        "de": "Folge LowPixelByte auf Steam"
+      }
+    },
+    {
+      "id": "indiedb",
+      "img": "/assets/showcase/indiedb-banner.webp",
+      "url": "https://www.indiedb.com/company/low-pixel-byte",
+      "alt": {
+        "en": "Follow LowPixelByte on IndieDB",
+        "es": "Sigue a LowPixelByte en IndieDB",
+        "pt": "Siga a LowPixelByte no IndieDB",
+        "de": "Folge LowPixelByte auf IndieDB"
+      }
+    }
+  ]
 }
