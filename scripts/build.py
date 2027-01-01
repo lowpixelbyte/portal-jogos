@@ -123,7 +123,7 @@ def head(title, site, desc, url, lang, prefix, path, jsonld="", image="", robots
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/PressStart2P.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/VT323.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style.min.css">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{esc(site)}">
 <meta property="og:title" content="{esc(title)} | {esc(site)}">
@@ -142,6 +142,9 @@ def foot(site, lang, prefix):
     u = UI[lang]
     return f"""<footer class="site-footer"><p>{esc(site)} — {u['footer']}</p>
 <nav><a href="{prefix}/studio/">{u['studio'].upper()}</a> · <a href="{prefix}/about/">{u['about'].upper()}</a> · <a href="{prefix}/privacy/">{u['privacy'].upper()}</a> · <a href="{prefix}/terms/">{u['terms'].upper()}</a> · <a href="{prefix}/contact/">{u['contact'].upper()}</a> · <a href="{prefix}/new-games/">{u['new_games'].upper()}</a> · <a href="{prefix}/random/">{u['random'].upper()}</a></nav></footer>
+<script>
+document.addEventListener("click",function(e){{var f=e.target.closest(".game-facade");if(f&&!f.dataset.loaded){{f.dataset.loaded=1;var i=document.createElement("iframe");i.src=f.dataset.src;i.allow="autoplay; fullscreen; gamepad; clipboard-write";i.allowFullscreen=true;i.title=f.dataset.title;f.innerHTML="";f.appendChild(i);return}}var b=e.target.closest(".studio-banner.facade");if(b&&!b.dataset.loaded){{b.dataset.loaded=1;var v=document.createElement("video");v.src=b.dataset.video;v.poster=b.dataset.poster||"";v.autoplay=true;v.muted=true;v.loop=true;v.playsInline=true;v.controls=true;b.innerHTML="";b.appendChild(v)}}}});
+</script>
 </body></html>"""
 
 def page(title, site, desc, url, lang, prefix, path, body, jsonld="", image="", robots=""):
@@ -207,6 +210,12 @@ def main():
     OUT.mkdir()
     shutil.copytree(ROOT / "assets", OUT / "assets")
     if (ROOT / "covers").exists(): shutil.copytree(ROOT / "covers", OUT / "covers")
+    if (ROOT / "covers_webp").exists(): shutil.copytree(ROOT / "covers_webp", OUT / "covers_webp")
+    css_src = (ROOT / "assets" / "style.css").read_text(encoding="utf-8")
+    css_min = re.sub(r"/\*.*?\*/", "", css_src, flags=re.S)
+    css_min = re.sub(r"\s+", " ", css_min)
+    css_min = re.sub(r"\s*([{};:,>])\s*", r"\1", css_min).strip()
+    (OUT / "assets" / "style.min.css").write_text(css_min, encoding="utf-8")
     if (ROOT / "assets" / "favicon.ico").exists():
         shutil.copyfile(ROOT / "assets" / "favicon.ico", OUT / "favicon.ico")
     (OUT / "site.webmanifest").write_text(json.dumps({
@@ -219,7 +228,9 @@ def main():
         ensure_ascii=False), encoding="utf-8")
     (OUT / "_headers").write_text(
         "/assets/fonts/*\n  Cache-Control: public, max-age=31536000, immutable\n"
+        "/assets/style.min.css\n  Cache-Control: public, max-age=86400\n"
         "/covers/*\n  Cache-Control: public, max-age=604800\n"
+        "/covers_webp/*\n  Cache-Control: public, max-age=604800\n"
         "/assets/showcase/*\n  Cache-Control: public, max-age=604800\n"
         "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n", encoding="utf-8")
 
@@ -255,7 +266,7 @@ def main():
         studio_sec = ""
         if studio:
             soc_html = "".join(f'<a class="social-link" href="{esc(x["url"])}" target="_blank" rel="me noopener">{esc(x["name"])}</a>' for x in socials)
-            banner = (f'<div class="studio-banner"><video src="{esc(studio["banner"])}" poster="{esc(studio.get("bannerPoster",""))}" muted autoplay loop playsinline preload="metadata"></video></div>'
+            banner = (f'<div class="studio-banner facade" data-video="{esc(studio["banner"])}" data-poster="{esc(studio.get("bannerPoster",""))}"><img src="{esc(studio.get("bannerPoster",""))}" alt="{esc(site["title"])} reveal" loading="eager" decoding="async"><button type="button" class="play-btn banner-play" aria-label="Play studio video">▶</button></div>'
                       if studio.get("banner") else "")
             studio_sec = f"""<section class="studio">{banner}
 <p class="studio-kicker">{esc(u['studio'])}</p><h2 class="studio-title">{esc(site['title'])}</h2>
@@ -301,9 +312,14 @@ chips.forEach(b=>b.onclick=()=>{{chips.forEach(x=>x.classList.remove('active'));
         for g in games:
             pg_id = g["url"].rstrip("/").split("/")[-1] if "playgama" in g["url"] else ""
             embed_src = g["embed"] or (f"https://playgama.com/export/game/{pg_id}?clid={PG_CLID}" if pg_id else "")
-            play = (f'<div class="frame-wrap"><iframe src="{esc(embed_src)}" allow="autoplay; fullscreen; gamepad; clipboard-write" allowfullscreen title="{esc(g["title"])}"></iframe></div>'
-                    if embed_src else
-                    f'<a class="play-btn" href="{esc(g["url"])}" target="_blank" rel="noopener">{u["play_now"]}</a>' if g["url"] else "")
+            poster = f'/covers_webp/{g["slug"]}.jpg' if False else (g.get("cover") or "")
+            play = (f'<div class="frame-wrap game-facade" data-src="{esc(embed_src)}" data-title="{esc(g["title"])}">'
+                    + (f'<img src="{esc(poster)}" alt="{esc(g["title"])}" loading="eager" decoding="async">' if poster else "")
+                    + f'<button type="button" class="play-btn facade-play" aria-label="{esc(u["play_now"])}">{u["play_now"]}</button></div>'
+                    if embed_src and g["embed"] == "" and "playgama.com/export" in embed_src else
+                    (f'<div class="frame-wrap"><iframe src="{esc(embed_src)}" loading="lazy" allow="autoplay; fullscreen; gamepad; clipboard-write" allowfullscreen title="{esc(g["title"])}"></iframe></div>'
+                     if embed_src else
+                    f'<a class="play-btn" href="{esc(g["url"])}" target="_blank" rel="noopener">{u["play_now"]}</a>' if g["url"] else ""))
             on_pg = f' <a href="{esc(g["url"])}" target="_blank" rel="noopener">{u["play_on"]}</a>' if pg_id else ""
             devref = f'<section class="howto dev-ref"><p>{u["dev_ref"]} <a href="{DEV_REFERRAL}" target="_blank" rel="noopener sponsored">{DEV_REFERRAL}</a></p></section>' if pg_id else ""
             rel = "".join(card(o, lang, prefix) for o in sorted((x for x in games if x is not g), key=lambda o: (-len(set(o["tags"]) & set(g["tags"])), o["category"] != g["category"]))[:4])
@@ -352,7 +368,7 @@ chips.forEach(b=>b.onclick=()=>{{chips.forEach(x=>x.classList.remove('active'));
                          if (f.get("media") or f.get("cover")) else "")
                 inner = media + f'<div class="featured-body"><h3>{esc(f["title"])}</h3><span class="status-badge">{esc(sl(f.get("status")))}</span><p class="featured-pitch">{esc(sl(f.get("pitch")))}</p><span class="featured-tags">{esc(sl(f.get("genre")))}</span></div>'
                 fcards.append(f'<a class="featured-card" href="{esc(f["url"])}" target="_blank" rel="noopener">{inner}</a>' if f.get("url") else f'<article class="featured-card">{inner}</article>')
-            banner = (f'<div class="trailer-wrap"><video src="{esc(studio["banner"])}" poster="{esc(studio.get("bannerPoster",""))}" controls muted playsinline preload="metadata"></video></div>'
+            banner = (f'<div class="trailer-wrap"><video src="{esc(studio["banner"])}" poster="{esc(studio.get("bannerPoster",""))}" controls muted playsinline preload="none" loading="lazy"></video></div>'
                       if studio.get("banner") else "")
             sb = f"""<main class="wrap studio-page"><h1>{esc(site['title'])} — {esc(u['studio'])}</h1>
 <p class="studio-pitch">{esc(sl(studio.get('tagline')))}</p>

@@ -629,3 +629,14 @@ a.featured-card:focus-visible,
   .featured-card:hover .featured-media img,
   .featured-card:hover .featured-media video { transform: none; }
 }
+
+/* ---------- Performance: facade de iframe/banner + imagens ---------- */
+.game-facade { position: relative; cursor: pointer; overflow: hidden; }
+.game-facade > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.game-facade > iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.game-facade .facade-play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 2; white-space: nowrap; }
+.game-facade .facade-play:hover { transform: translate(-50%, -55%); }
+.studio-banner.facade { cursor: pointer; position: relative; overflow: hidden; }
+.studio-banner.facade > img, .studio-banner.facade > video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.studio-banner.facade .banner-play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 2; }
+.featured-media img, .gallery img, .card > img { decoding: async; }
