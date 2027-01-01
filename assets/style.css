@@ -126,12 +126,10 @@ input#q:focus { outline: 3px solid #fff; outline-offset: 4px; box-shadow: 5px 5p
 /* ---------- Filtros / chips ---------- */
 .filters {
   display: flex;
+  flex-wrap: wrap;
   gap: .6rem;
   padding: 1.2rem .2rem 1.2rem;
-  overflow-x: auto;
-  scrollbar-width: none;
 }
-.filters::-webkit-scrollbar { display: none; }
 .chip {
   flex: 0 0 auto;
   font-family: var(--body);
