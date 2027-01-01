@@ -11,51 +11,143 @@
     "pt": "A LowPixelByte é um estúdio autoral que cria terror atmosférico, puzzles cooperativos e experimentos arcade. Nossos jogos são rápidos de aprender, difíceis de largar e sempre grátis para testar online.",
     "de": "LowPixelByte ist ein Ein-Personen-Studio für atmosphärischen Horror, Koop-Puzzles und Arcade-Experimente. Unsere Spiele sind schnell gelernt, schwer wegzulegen und immer kostenlos online spielbar."
   },
-  "banner": "/assets/showcase/reveal.mp4",
+  "banner": "/assets/showcase/reveal.webm",
   "bannerPoster": "/assets/showcase/ktla-cover.webp",
   "socials": [
-    {"name": "X", "url": "https://x.com/lowpixelbyte"},
-    {"name": "Instagram", "url": "https://instagram.com/lowpixelbyte"},
-    {"name": "itch.io", "url": "https://lowpixelbyte.itch.io"},
-    {"name": "GitHub", "url": "https://github.com/lowpixelbyte"},
-    {"name": "Playgama", "url": "https://playgama.com/"}
+    {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/developer/lowpixelbyte"
+    },
+    {
+      "name": "X",
+      "url": "https://x.com/lowpixelbyte"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://instagram.com/lowpixelbyte"
+    },
+    {
+      "name": "itch.io",
+      "url": "https://lowpixelbyte.itch.io"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/lowpixelbyte"
+    },
+    {
+      "name": "Playgama",
+      "url": "https://playgama.com/"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://www.tiktok.com/@lowpixelbyte"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@LowPixelByte"
+    },
+    {
+      "name": "IndieDB",
+      "url": "https://www.indiedb.com/company/low-pixel-byte"
+    },
+    {
+      "name": "Spawn.co",
+      "url": "https://www.spawn.co/@lowpixelbyte"
+    }
   ],
   "featured": [
     {
+      "title": "Arrow Survival: 15 Seconds",
+      "media": "/covers_webp/arrow-survival-15-seconds.webp",
+      "cover": "/covers_webp/arrow-survival-15-seconds.webp",
+      "url": "https://store.steampowered.com/app/4060720/Arrow_Survival_15_Seconds/",
+      "demo": "https://store.steampowered.com/app/4105180/",
+      "genre": {
+        "en": "Fast arcade survival",
+        "es": "Supervivencia arcade rápida",
+        "pt": "Sobrevivência arcade rápida",
+        "de": "Schnelles Arcade-Survival"
+      },
+      "status": {
+        "en": "Out now on Steam",
+        "es": "Ya disponible en Steam",
+        "pt": "Disponível na Steam",
+        "de": "Jetzt auf Steam"
+      },
+      "pitch": {
+        "en": "Dodge waves of arrows and survive 15 intense seconds in this fast arcade challenge.",
+        "es": "Esquiva oleadas de flechas y sobrevive 15 segundos intensos en este rápido reto arcade.",
+        "pt": "Desvie de ondas de flechas e sobreviva 15 segundos intensos neste rápido desafio arcade.",
+        "de": "Weiche Pfeilwellen aus und überlebe 15 intensive Sekunden in dieser schnellen Arcade-Herausforderung."
+      }
+    },
+    {
       "title": "Keep The Light Alive",
-      "media": "/assets/showcase/ktla-clip1.gif",
+      "media": "/assets/showcase/ktla-clip1.webp",
       "cover": "/assets/showcase/ktla-cover.webp",
       "url": "",
-      "genre": {"en": "Atmospheric survival horror", "es": "Terror de supervivencia atmosférico", "pt": "Terror de sobrevivência atmosférico", "de": "Atmosphärischer Survival-Horror"},
-      "status": {"en": "In development", "es": "En desarrollo", "pt": "Em desenvolvimento", "de": "In Entwicklung"},
+      "genre": {
+        "en": "Atmospheric survival horror",
+        "es": "Terror de supervivencia atmosférico",
+        "pt": "Terror de sobrevivência atmosférico",
+        "de": "Atmosphärischer Survival-Horror"
+      },
+      "status": {
+        "en": "In development",
+        "es": "En desarrollo",
+        "pt": "Em desenvolvimento",
+        "de": "In Entwicklung"
+      },
       "pitch": {
         "en": "A night watchman keeps a generator alive for three nights while something patient waits exactly where the light ends.",
         "es": "Un vigilante nocturno mantiene vivo un generador durante tres noches mientras algo paciente espera justo donde termina la luz.",
         "pt": "Um vigia noturno mantém um gerador vivo por três noites enquanto algo paciente espera exatamente onde a luz termina.",
         "de": "Ein Nachtwächter hält drei Nächte lang einen Generator am Leben, während etwas Geduldiges genau dort wartet, wo das Licht endet."
-      }
+      },
+      "video": "/assets/showcase/ktla-clip1.webm"
     },
     {
       "title": "nijoaju: Forest Together",
       "media": "/assets/showcase/nijoaju-title.webp",
       "cover": "/assets/showcase/nijoaju-forest.webp",
-      "url": "",
-      "genre": {"en": "Local co-op puzzle platformer", "es": "Puzles y plataformas cooperativo local", "pt": "Puzzle de plataforma cooperativo local", "de": "Lokaler Koop-Puzzle-Plattformer"},
-      "status": {"en": "In development", "es": "En desarrollo", "pt": "Em desenvolvimento", "de": "In Entwicklung"},
+      "url": "https://store.steampowered.com/app/4332830/Nijoaju/",
+      "genre": {
+        "en": "Local co-op puzzle platformer",
+        "es": "Puzles y plataformas cooperativo local",
+        "pt": "Puzzle de plataforma cooperativo local",
+        "de": "Lokaler Koop-Puzzle-Plattformer"
+      },
+      "status": {
+        "en": "Steam demo · Jan 6, 2027",
+        "es": "Demo en Steam · 6 ene 2027",
+        "pt": "Demo na Steam · 6 jan 2027",
+        "de": "Steam-Demo · 6. Jan 2027"
+      },
       "pitch": {
         "en": "Two players share water, stones and levers across four hand-made forest levels.",
         "es": "Dos jugadores comparten agua, piedras y palancas en cuatro niveles de bosque hechos a mano.",
         "pt": "Dois jogadores dividem água, pedras e alavancas em quatro fases de floresta feitas à mão.",
         "de": "Zwei Spieler teilen Wasser, Steine und Hebel über vier handgebaute Wald-Level."
-      }
+      },
+      "demo": "https://store.steampowered.com/app/5767400/"
     },
     {
       "title": "Urban Gang Roguelike",
       "media": "",
       "cover": "/assets/showcase/urban-gang-cover.webp",
       "url": "",
-      "genre": {"en": "1-bit auto-battler roguelite", "es": "Roguelite auto-battler 1-bit", "pt": "Roguelite auto-battler 1-bit", "de": "1-Bit-Auto-Battler-Roguelite"},
-      "status": {"en": "In development", "es": "En desarrollo", "pt": "Em desenvolvimento", "de": "In Entwicklung"},
+      "genre": {
+        "en": "1-bit auto-battler roguelite",
+        "es": "Roguelite auto-battler 1-bit",
+        "pt": "Roguelite auto-battler 1-bit",
+        "de": "1-Bit-Auto-Battler-Roguelite"
+      },
+      "status": {
+        "en": "In development",
+        "es": "En desarrollo",
+        "pt": "Em desenvolvimento",
+        "de": "In Entwicklung"
+      },
       "pitch": {
         "en": "Pick a gang, conquer four worlds and five levels each, and smash the enemy bases.",
         "es": "Elige una banda, conquista cuatro mundos y cinco niveles en cada uno, y destruye las bases enemigas.",
@@ -68,8 +160,18 @@
       "media": "",
       "cover": "",
       "url": "",
-      "genre": {"en": "Top-down pixel horror", "es": "Terror pixel cenital", "pt": "Terror pixel top-down", "de": "Top-down-Pixel-Horror"},
-      "status": {"en": "In development", "es": "En desarrollo", "pt": "Em desenvolvimento", "de": "In Entwicklung"},
+      "genre": {
+        "en": "Top-down pixel horror",
+        "es": "Terror pixel cenital",
+        "pt": "Terror pixel top-down",
+        "de": "Top-down-Pixel-Horror"
+      },
+      "status": {
+        "en": "In development",
+        "es": "En desarrollo",
+        "pt": "Em desenvolvimento",
+        "de": "In Entwicklung"
+      },
       "pitch": {
         "en": "Your lantern keeps you warm but draws an unseen listener. Light on: see. Light off: hide and freeze.",
         "es": "Tu linterna te da calor pero atrae a un oyente invisible. Luz encendida: ver. Luz apagada: esconderse y congelarse.",
@@ -82,8 +184,18 @@
       "media": "",
       "cover": "",
       "url": "",
-      "genre": {"en": "Top-down pixel horror", "es": "Terror pixel cenital", "pt": "Terror pixel top-down", "de": "Top-down-Pixel-Horror"},
-      "status": {"en": "In development", "es": "En desarrollo", "pt": "Em desenvolvimento", "de": "In Entwicklung"},
+      "genre": {
+        "en": "Top-down pixel horror",
+        "es": "Terror pixel cenital",
+        "pt": "Terror pixel top-down",
+        "de": "Top-down-Pixel-Horror"
+      },
+      "status": {
+        "en": "In development",
+        "es": "En desarrollo",
+        "pt": "Em desenvolvimento",
+        "de": "In Entwicklung"
+      },
       "pitch": {
         "en": "One candle, one dark mansion, one invisible threat that comes closer with darkness and noise.",
         "es": "Una vela, una mansión oscura y una amenaza invisible que se acerca con la oscuridad y el ruido.",
@@ -96,8 +208,18 @@
       "media": "",
       "cover": "",
       "url": "",
-      "genre": {"en": "Fixed-room survival horror", "es": "Terror de supervivencia en sala fija", "pt": "Terror de sobrevivência em sala fixa", "de": "Fester-Raum-Survival-Horror"},
-      "status": {"en": "In development", "es": "En desarrollo", "pt": "Em desenvolvimento", "de": "In Entwicklung"},
+      "genre": {
+        "en": "Fixed-room survival horror",
+        "es": "Terror de supervivencia en sala fija",
+        "pt": "Terror de sobrevivência em sala fixa",
+        "de": "Fester-Raum-Survival-Horror"
+      },
+      "status": {
+        "en": "In development",
+        "es": "En desarrollo",
+        "pt": "Em desenvolvimento",
+        "de": "In Entwicklung"
+      },
       "pitch": {
         "en": "A keeper in a snowed-in signal hut survives three nights: stove, lamp fuel, and knocks you must not answer.",
         "es": "Un guardián en una cabaña de señales nevada sobrevive tres noches: estufa, combustible de lámpara y golpes que no debes responder.",
@@ -110,8 +232,18 @@
       "media": "",
       "cover": "",
       "url": "",
-      "genre": {"en": "Top-down pixel horror", "es": "Terror pixel cenital", "pt": "Terror pixel top-down", "de": "Top-down-Pixel-Horror"},
-      "status": {"en": "In development", "es": "En desarrollo", "pt": "Em desenvolvimento", "de": "In Entwicklung"},
+      "genre": {
+        "en": "Top-down pixel horror",
+        "es": "Terror pixel cenital",
+        "pt": "Terror pixel top-down",
+        "de": "Top-down-Pixel-Horror"
+      },
+      "status": {
+        "en": "In development",
+        "es": "En desarrollo",
+        "pt": "Em desenvolvimento",
+        "de": "In Entwicklung"
+      },
       "pitch": {
         "en": "A tall shadow moves only in darkness. Freeze it with the lantern, collect five candles and escape the house.",
         "es": "Una sombra alta solo se mueve en la oscuridad. Congélala con la linterna, recoge cinco velas y escapa de la casa.",
@@ -124,8 +256,18 @@
       "media": "",
       "cover": "",
       "url": "",
-      "genre": {"en": "Arcade", "es": "Arcade", "pt": "Arcade", "de": "Arcade"},
-      "status": {"en": "In development", "es": "En desarrollo", "pt": "Em desenvolvimento", "de": "In Entwicklung"},
+      "genre": {
+        "en": "Arcade",
+        "es": "Arcade",
+        "pt": "Arcade",
+        "de": "Arcade"
+      },
+      "status": {
+        "en": "In development",
+        "es": "En desarrollo",
+        "pt": "Em desenvolvimento",
+        "de": "In Entwicklung"
+      },
       "pitch": {
         "en": "Pong played through sonar echoes from the dark. Score kills the ambient light; five points win.",
         "es": "Pong jugado a través de ecos de sonar desde la oscuridad. Marcar apaga la luz ambiental; cinco puntos ganan.",
