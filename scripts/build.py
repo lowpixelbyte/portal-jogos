@@ -265,7 +265,7 @@ def main():
 
         studio_sec = ""
         if studio:
-            soc_html = "".join(f'<a class="social-link" href="{esc(x["url"])}" target="_blank" rel="me noopener">{esc(x["name"])}</a>' for x in socials)
+            soc_html = "".join(f'<a class="social-link" href="{esc(x["url"])}" target="_blank" rel="me noopener">{esc(x["name"])}</a>' for x in socials if "github" not in x["url"].lower())
             banner = (f'<div class="studio-banner facade" data-video="{esc(studio["banner"])}" data-poster="{esc(studio.get("bannerPoster",""))}"><img src="{esc(studio.get("bannerPoster",""))}" alt="{esc(site["title"])} reveal" loading="eager" decoding="async"><button type="button" class="play-btn banner-play" aria-label="Play studio video">▶</button></div>'
                       if studio.get("banner") else "")
             studio_sec = f"""<section class="studio">{banner}
