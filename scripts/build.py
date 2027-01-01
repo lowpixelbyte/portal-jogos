@@ -69,6 +69,7 @@ UI = {
 }
 LANGS = ["en", "es", "pt", "de"]
 DEV_REFERRAL = "https://developer.playgama.com/r/99ACF83C267A5B40"
+PG_CLID = "p_22c10274-fa14-471f-9ddd-0d652f31668a"  # Playgama partner id (widgets profile) - revenue attribution
 
 def loc(g, base_key, lang):
     if lang == "en": return g.get(base_key, "")
@@ -186,7 +187,7 @@ chips.forEach(b=>b.onclick=()=>{{chips.forEach(x=>x.classList.remove('active'));
 
         for g in games:
             pg_id = g["url"].rstrip("/").split("/")[-1] if "playgama" in g["url"] else ""
-            embed_src = g["embed"] or (f"https://playgama.com/export/game/{pg_id}" if pg_id else "")
+            embed_src = g["embed"] or (f"https://playgama.com/export/game/{pg_id}?clid={PG_CLID}" if pg_id else "")
             play = (f'<div class="frame-wrap"><iframe src="{esc(embed_src)}" allow="autoplay; fullscreen; gamepad; clipboard-write" allowfullscreen title="{esc(g["title"])}"></iframe></div>'
                     if embed_src else
                     f'<a class="play-btn" href="{esc(g["url"])}" target="_blank" rel="noopener">{u["play_now"]}</a>' if g["url"] else "")
