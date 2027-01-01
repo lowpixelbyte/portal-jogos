@@ -35,7 +35,7 @@ def cat_label(cat, lang): return CATS.get(cat, {}).get(lang, cat)
 
 UI = {
  "en": {"desc": "Play free games in your browser: action, puzzle, horror and adventure, no downloads.",
-  "search": "Search games...", "all": "All", "play": "▶ Play", "play_online_free": "Play Online Free", "all_games": "All games",
+  "search": "Search games...", "all": "All", "play": "▶ Play", "play_now": "▶ Play now", "play_online_free": "Play Online Free", "all_games": "All games", "studio": "Studio", "studio_games": "Games by LowPixelByte",
   "play_on": "Play on Playgama", "dev_ref": "Publish your games on Playgama (developer referral):",
   "similar": "Similar games", "howto": "How to play", "categories": "Categories",
   "latest": "Latest releases", "popular": "Most played", "empty": "No games found.",
@@ -43,7 +43,7 @@ UI = {
   "about": "About", "privacy": "Privacy Policy", "terms": "Terms of Use", "contact": "Contact",
   "random": "Random game", "footer": "free browser games."},
  "es": {"desc": "Juega gratis en tu navegador: acción, puzzles, terror y aventura, sin descargas.",
-  "search": "Buscar juegos...", "all": "Todos", "play": "▶ Jugar", "play_online_free": "Jugar gratis online", "all_games": "Todos los juegos",
+  "search": "Buscar juegos...", "all": "Todos", "play": "▶ Jugar", "play_now": "▶ Jugar ahora", "play_online_free": "Jugar gratis online", "all_games": "Todos los juegos", "studio": "Estudio", "studio_games": "Juegos de LowPixelByte",
   "play_on": "Jugar en Playgama", "dev_ref": "Publica tus juegos en Playgama (referencia de desarrollador):",
   "similar": "Juegos similares", "howto": "Cómo jugar", "categories": "Categorías",
   "latest": "Últimos lanzamientos", "popular": "Más jugados", "empty": "No se encontraron juegos.",
@@ -51,7 +51,7 @@ UI = {
   "about": "Acerca de", "privacy": "Privacidad", "terms": "Términos de uso", "contact": "Contacto",
   "random": "Juego aleatorio", "footer": "juegos gratis en el navegador."},
  "pt": {"desc": "Jogue grátis no navegador: ação, puzzle, terror e aventura, sem baixar nada.",
-  "search": "Buscar jogo...", "all": "Todos", "play": "▶ Jogar", "play_online_free": "Jogar grátis online", "all_games": "Todos os jogos",
+  "search": "Buscar jogo...", "all": "Todos", "play": "▶ Jogar", "play_now": "▶ Jogar agora", "play_online_free": "Jogar grátis online", "all_games": "Todos os jogos", "studio": "Estúdio", "studio_games": "Jogos da LowPixelByte",
   "play_on": "Jogar no Playgama", "dev_ref": "Publique seus jogos no Playgama (referência de desenvolvedor):",
   "similar": "Jogos parecidos", "howto": "Como jogar", "categories": "Categorias",
   "latest": "Lançamentos", "popular": "Mais jogados", "empty": "Nenhum jogo encontrado.",
@@ -59,7 +59,7 @@ UI = {
   "about": "Sobre", "privacy": "Privacidade", "terms": "Termos de uso", "contact": "Contato",
   "random": "Jogo aleatório", "footer": "jogos grátis no navegador."},
  "de": {"desc": "Spiele kostenlos im Browser: Action, Puzzle, Horror und Abenteuer, ohne Downloads.",
-  "search": "Spiele suchen...", "all": "Alle", "play": "▶ Spielen", "play_online_free": "Kostenlos online spielen", "all_games": "Alle Spiele",
+  "search": "Spiele suchen...", "all": "Alle", "play": "▶ Spielen", "play_now": "▶ Jetzt spielen", "play_online_free": "Kostenlos online spielen", "all_games": "Alle Spiele", "studio": "Studio", "studio_games": "Spiele von LowPixelByte",
   "play_on": "Auf Playgama spielen", "dev_ref": "Veröffentliche deine Spiele auf Playgama (Entwickler-Referral):",
   "similar": "Ähnliche Spiele", "howto": "So spielst du", "categories": "Kategorien",
   "latest": "Neueste Spiele", "popular": "Beliebteste Spiele", "empty": "Keine Spiele gefunden.",
@@ -135,7 +135,7 @@ def head(title, site, desc, url, lang, prefix, path, jsonld="", image="", robots
 def foot(site, lang, prefix):
     u = UI[lang]
     return f"""<footer class="site-footer"><p>{esc(site)} — {u['footer']}</p>
-<nav><a href="{prefix}/about/">{u['about'].upper()}</a> · <a href="{prefix}/privacy/">{u['privacy'].upper()}</a> · <a href="{prefix}/terms/">{u['terms'].upper()}</a> · <a href="{prefix}/contact/">{u['contact'].upper()}</a> · <a href="{prefix}/new-games/">{u['new_games'].upper()}</a> · <a href="{prefix}/random/">{u['random'].upper()}</a></nav></footer>
+<nav><a href="{prefix}/studio/">{u['studio'].upper()}</a> · <a href="{prefix}/about/">{u['about'].upper()}</a> · <a href="{prefix}/privacy/">{u['privacy'].upper()}</a> · <a href="{prefix}/terms/">{u['terms'].upper()}</a> · <a href="{prefix}/contact/">{u['contact'].upper()}</a> · <a href="{prefix}/new-games/">{u['new_games'].upper()}</a> · <a href="{prefix}/random/">{u['random'].upper()}</a></nav></footer>
 </body></html>"""
 
 def page(title, site, desc, url, lang, prefix, path, body, jsonld="", image="", robots=""):
@@ -184,6 +184,13 @@ def main():
     data = json.loads((ROOT / "games.json").read_text(encoding="utf-8"))
     site, games = data["site"], data["games"]
     base = site["url"].rstrip("/")
+    studio_path = ROOT / "studio.json"
+    studio = json.loads(studio_path.read_text(encoding="utf-8")) if studio_path.exists() else {}
+    def sl(d):
+        if isinstance(d, dict): return d.get(lang) or d.get("en") or ""
+        return d or ""
+    socials = studio.get("socials", [])
+    featured = studio.get("featured", [])
     for g in games:
         g.setdefault("slug", slugify(g["title"]))
         for k in ("description", "category", "cover", "url", "embed", "mobile", "instructions", "date_added"):
@@ -224,14 +231,36 @@ def main():
             links = "".join(f'<a class="chip" href="{prefix}/category/{slugify(c)}/">{esc(cat_label(c, lang))} ({sum(1 for g in games if g["category"]==c)})</a>' for c in cats)
             extra += f'<h2 class="section-title">{u["categories"]}</h2><nav class="filters">{links}</nav>'
 
+        studio_sec = ""
+        if studio:
+            soc_html = "".join(f'<a class="social-link" href="{esc(x["url"])}" target="_blank" rel="me noopener">{esc(x["name"])}</a>' for x in socials)
+            banner = (f'<div class="studio-banner"><video src="{esc(studio["banner"])}" poster="{esc(studio.get("bannerPoster",""))}" muted autoplay loop playsinline preload="metadata"></video></div>'
+                      if studio.get("banner") else "")
+            studio_sec = f"""<section class="studio">{banner}
+<p class="studio-kicker">{esc(u['studio'])}</p><h2 class="studio-title">{esc(site['title'])}</h2>
+<p class="studio-pitch">{esc(sl(studio.get('tagline')))}</p>
+<div class="studio-actions"><a class="studio-cta is-primary" href="{prefix}/studio/">{esc(u['studio'])}</a>
+<div class="socials">{soc_html}</div></div></section>"""
+        feat_sec = ""
+        if featured:
+            fcards = []
+            for f in featured:
+                media = (f'<div class="featured-media"><img loading="lazy" src="{esc(f.get("media") or f.get("cover"))}" alt="{esc(f["title"])}"></div>'
+                         if (f.get("media") or f.get("cover")) else "")
+                body_inner = f'<div class="featured-body"><h3>{esc(f["title"])}</h3><span class="status-badge">{esc(sl(f.get("status")))}</span><p class="featured-pitch">{esc(sl(f.get("pitch")))}</p><span class="featured-tags">{esc(sl(f.get("genre")))}</span></div>'
+                inner = media + body_inner
+                fcards.append(f'<a class="featured-card" href="{esc(f["url"])}" target="_blank" rel="noopener">{inner}</a>' if f.get("url") else f'<article class="featured-card">{inner}</article>')
+            feat_sec = f'<h2 class="section-title">{esc(u["studio_games"])}</h2><section class="featured-grid">{"".join(fcards)}</section>'
         body = f"""<main class="wrap">
 <section class="hero"><h1>{esc(site['title'])}</h1><p>{esc(u['desc'])}</p>
 <input id="q" type="search" placeholder="{esc(u['search'])}" aria-label="{esc(u['search'])}"></section>
+{studio_sec}
 <div class="filters">{chips}</div>
 <h2 class="section-title">{u["all_games"]}</h2>
 <section class="grid" id="all-grid">{"".join(card(g, lang, prefix, eager=2 if i == 0 else (1 if i < 6 else 0)) for i, g in enumerate(games))}</section>
 <p class="empty-msg" hidden>{u['empty']}</p>
 {extra}
+{feat_sec}
 </main>
 <script>
 const q=document.querySelector('#q'),cards=[...document.querySelectorAll('#all-grid .card')],chips=[...document.querySelectorAll('.chip[data-cat]')],empty=document.querySelector('.empty-msg');
@@ -241,7 +270,7 @@ q.addEventListener('input',apply);
 chips.forEach(b=>b.onclick=()=>{{chips.forEach(x=>x.classList.remove('active'));b.classList.add('active');cat=b.dataset.cat;apply()}});
 </script>"""
         org = {"@type": "Organization", "@id": base + "/#org", "name": site["title"], "url": base + "/",
-               "description": u["desc"], "sameAs": site.get("sameAs") or ["https://github.com/lowpixelbyte"]}
+               "description": u["desc"], "sameAs": [x["url"] for x in socials] or site.get("sameAs") or ["https://github.com/lowpixelbyte"]}
         home_ld = {"@context": "https://schema.org", "@graph": [
             {"@type": "WebSite", "@id": base + "/#website", "name": site["title"], "url": base + "/",
              "alternateName": ["LowPixelByte Games", "Low Pixel Byte"], "inLanguage": lang, "publisher": {"@id": base + "/#org"}},
@@ -293,6 +322,29 @@ chips.forEach(b=>b.onclick=()=>{{chips.forEach(x=>x.classList.remove('active'));
                     {"@type": "ListItem", "position": i + 1, "name": g["title"],
                      "url": url_for(base, ("" if lang == "en" else "/" + lang) + f"/game/{g['slug']}/")} for i, g in enumerate(cg)]}}
             emit(f"category/{slugify(c)}/index.html", f'{u["games_in"]} {cat_label(c, lang)}', cdesc, b, ldjson(c_ld))
+
+        if studio:
+            soc_html = "".join(f'<a class="platform-btn" href="{esc(x["url"])}" target="_blank" rel="me noopener">{esc(x["name"])}</a>' for x in socials)
+            fcards = []
+            for f in featured:
+                media = (f'<div class="featured-media"><img loading="lazy" src="{esc(f.get("media") or f.get("cover"))}" alt="{esc(f["title"])}"></div>'
+                         if (f.get("media") or f.get("cover")) else "")
+                inner = media + f'<div class="featured-body"><h3>{esc(f["title"])}</h3><span class="status-badge">{esc(sl(f.get("status")))}</span><p class="featured-pitch">{esc(sl(f.get("pitch")))}</p><span class="featured-tags">{esc(sl(f.get("genre")))}</span></div>'
+                fcards.append(f'<a class="featured-card" href="{esc(f["url"])}" target="_blank" rel="noopener">{inner}</a>' if f.get("url") else f'<article class="featured-card">{inner}</article>')
+            banner = (f'<div class="trailer-wrap"><video src="{esc(studio["banner"])}" poster="{esc(studio.get("bannerPoster",""))}" controls muted playsinline preload="metadata"></video></div>'
+                      if studio.get("banner") else "")
+            sb = f"""<main class="wrap studio-page"><h1>{esc(site['title'])} — {esc(u['studio'])}</h1>
+<p class="studio-pitch">{esc(sl(studio.get('tagline')))}</p>
+{banner}
+<section class="about-block"><div><h2>{esc(u['studio'])}</h2><p>{esc(sl(studio.get('bio')))}</p></div>
+<div class="press-kit"><h2>Press kit</h2><p>LowPixelByte · Brazil</p><p><a href="https://github.com/lowpixelbyte" target="_blank" rel="me noopener">github.com/lowpixelbyte</a></p><p><a href="{prefix}/contact/">{esc(u['contact'])}</a></p></div></section>
+<h2>{esc(u['studio_games'])}</h2><section class="featured-grid">{"".join(fcards)}</section>
+<h2>{esc(u['studio'])} online</h2><div class="platforms">{soc_html}</div>
+</main>"""
+            emit("studio/index.html", f"{site['title']} — {u['studio']}", sl(studio.get('tagline')), sb,
+                 ldjson({"@context": "https://schema.org", "@type": "AboutPage", "name": f"{site['title']} — {u['studio']}",
+                         "url": base + prefix + "/studio/", "inLanguage": lang,
+                         "about": {"@id": base + "/#org"}}))
 
         for slug, texts in STATIC.items():
             t, txt = texts[lang]

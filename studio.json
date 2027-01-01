@@ -1,0 +1,138 @@
+{
+  "tagline": {
+    "en": "Independent Brazilian pixel game studio. We build small, tense worlds that run right in your browser.",
+    "es": "Estudio brasileño independiente de juegos pixel. Creamos mundos pequeños e intensos que corren directo en tu navegador.",
+    "pt": "Estúdio brasileiro independente de jogos pixel. Criamos mundos pequenos e intensos que rodam direto no navegador.",
+    "de": "Unabhängiges brasilianisches Pixel-Studio. Wir bauen kleine, spannende Welten, die direkt im Browser laufen."
+  },
+  "bio": {
+    "en": "LowPixelByte is a one-person studio making atmospheric horror, co-op puzzles and arcade experiments. Our games are short to learn, hard to put down, and always free to try online.",
+    "es": "LowPixelByte es un estudio unipersonal que crea terror atmosférico, puzles cooperativos y experimentos arcade. Nuestros juegos se aprenden rápido, cuesta soltarlos y siempre se pueden probar gratis online.",
+    "pt": "A LowPixelByte é um estúdio autoral que cria terror atmosférico, puzzles cooperativos e experimentos arcade. Nossos jogos são rápidos de aprender, difíceis de largar e sempre grátis para testar online.",
+    "de": "LowPixelByte ist ein Ein-Personen-Studio für atmosphärischen Horror, Koop-Puzzles und Arcade-Experimente. Unsere Spiele sind schnell gelernt, schwer wegzulegen und immer kostenlos online spielbar."
+  },
+  "banner": "/assets/showcase/reveal.mp4",
+  "bannerPoster": "/assets/showcase/ktla-cover.webp",
+  "socials": [
+    {"name": "X", "url": "https://x.com/lowpixelbyte"},
+    {"name": "Instagram", "url": "https://instagram.com/lowpixelbyte"},
+    {"name": "itch.io", "url": "https://lowpixelbyte.itch.io"},
+    {"name": "GitHub", "url": "https://github.com/lowpixelbyte"},
+    {"name": "Playgama", "url": "https://playgama.com/"}
+  ],
+  "featured": [
+    {
+      "title": "Keep The Light Alive",
+      "media": "/assets/showcase/ktla-clip1.gif",
+      "cover": "/assets/showcase/ktla-cover.webp",
+      "url": "",
+      "genre": {"en": "Atmospheric survival horror", "es": "Terror de supervivencia atmosférico", "pt": "Terror de sobrevivência atmosférico", "de": "Atmosphärischer Survival-Horror"},
+      "status": {"en": "In development", "es": "En desarrollo", "pt": "Em desenvolvimento", "de": "In Entwicklung"},
+      "pitch": {
+        "en": "A night watchman keeps a generator alive for three nights while something patient waits exactly where the light ends.",
+        "es": "Un vigilante nocturno mantiene vivo un generador durante tres noches mientras algo paciente espera justo donde termina la luz.",
+        "pt": "Um vigia noturno mantém um gerador vivo por três noites enquanto algo paciente espera exatamente onde a luz termina.",
+        "de": "Ein Nachtwächter hält drei Nächte lang einen Generator am Leben, während etwas Geduldiges genau dort wartet, wo das Licht endet."
+      }
+    },
+    {
+      "title": "nijoaju: Forest Together",
+      "media": "/assets/showcase/nijoaju-title.webp",
+      "cover": "/assets/showcase/nijoaju-forest.webp",
+      "url": "",
+      "genre": {"en": "Local co-op puzzle platformer", "es": "Puzles y plataformas cooperativo local", "pt": "Puzzle de plataforma cooperativo local", "de": "Lokaler Koop-Puzzle-Plattformer"},
+      "status": {"en": "In development", "es": "En desarrollo", "pt": "Em desenvolvimento", "de": "In Entwicklung"},
+      "pitch": {
+        "en": "Two players share water, stones and levers across four hand-made forest levels.",
+        "es": "Dos jugadores comparten agua, piedras y palancas en cuatro niveles de bosque hechos a mano.",
+        "pt": "Dois jogadores dividem água, pedras e alavancas em quatro fases de floresta feitas à mão.",
+        "de": "Zwei Spieler teilen Wasser, Steine und Hebel über vier handgebaute Wald-Level."
+      }
+    },
+    {
+      "title": "Urban Gang Roguelike",
+      "media": "",
+      "cover": "/assets/showcase/urban-gang-cover.webp",
+      "url": "",
+      "genre": {"en": "1-bit auto-battler roguelite", "es": "Roguelite auto-battler 1-bit", "pt": "Roguelite auto-battler 1-bit", "de": "1-Bit-Auto-Battler-Roguelite"},
+      "status": {"en": "In development", "es": "En desarrollo", "pt": "Em desenvolvimento", "de": "In Entwicklung"},
+      "pitch": {
+        "en": "Pick a gang, conquer four worlds and five levels each, and smash the enemy bases.",
+        "es": "Elige una banda, conquista cuatro mundos y cinco niveles en cada uno, y destruye las bases enemigas.",
+        "pt": "Escolha uma gangue, conquiste quatro mundos com cinco níveis cada e destrua as bases inimigas.",
+        "de": "Wähle eine Gang, erobere vier Welten mit je fünf Leveln und zerstöre die gegnerischen Basen."
+      }
+    },
+    {
+      "title": "Emberlight",
+      "media": "",
+      "cover": "",
+      "url": "",
+      "genre": {"en": "Top-down pixel horror", "es": "Terror pixel cenital", "pt": "Terror pixel top-down", "de": "Top-down-Pixel-Horror"},
+      "status": {"en": "In development", "es": "En desarrollo", "pt": "Em desenvolvimento", "de": "In Entwicklung"},
+      "pitch": {
+        "en": "Your lantern keeps you warm but draws an unseen listener. Light on: see. Light off: hide and freeze.",
+        "es": "Tu linterna te da calor pero atrae a un oyente invisible. Luz encendida: ver. Luz apagada: esconderse y congelarse.",
+        "pt": "Sua lanterna aquece, mas atrai um ouvinte invisível. Luz acesa: enxergar. Luz apagada: esconder e congelar.",
+        "de": "Deine Laterne wärmt dich, zieht aber einen unsichtbaren Zuhörer an. Licht an: sehen. Licht aus: verstecken und frieren."
+      }
+    },
+    {
+      "title": "Candlewake",
+      "media": "",
+      "cover": "",
+      "url": "",
+      "genre": {"en": "Top-down pixel horror", "es": "Terror pixel cenital", "pt": "Terror pixel top-down", "de": "Top-down-Pixel-Horror"},
+      "status": {"en": "In development", "es": "En desarrollo", "pt": "Em desenvolvimento", "de": "In Entwicklung"},
+      "pitch": {
+        "en": "One candle, one dark mansion, one invisible threat that comes closer with darkness and noise.",
+        "es": "Una vela, una mansión oscura y una amenaza invisible que se acerca con la oscuridad y el ruido.",
+        "pt": "Uma vela, uma mansão escura e uma ameaça invisível que se aproxima com o escuro e o barulho.",
+        "de": "Eine Kerze, ein dunkles Herrenhaus und eine unsichtbare Bedrohung, die mit Dunkelheit und Lärm näher kommt."
+      }
+    },
+    {
+      "title": "MILE 9",
+      "media": "",
+      "cover": "",
+      "url": "",
+      "genre": {"en": "Fixed-room survival horror", "es": "Terror de supervivencia en sala fija", "pt": "Terror de sobrevivência em sala fixa", "de": "Fester-Raum-Survival-Horror"},
+      "status": {"en": "In development", "es": "En desarrollo", "pt": "Em desenvolvimento", "de": "In Entwicklung"},
+      "pitch": {
+        "en": "A keeper in a snowed-in signal hut survives three nights: stove, lamp fuel, and knocks you must not answer.",
+        "es": "Un guardián en una cabaña de señales nevada sobrevive tres noches: estufa, combustible de lámpara y golpes que no debes responder.",
+        "pt": "Um vigia numa cabana de sinais nevada sobrevive três noites: fogão, combustível da lâmpada e batidas que você não pode responder.",
+        "de": "Ein Hüter in einer eingeschneiten Signalhütte überlebt drei Nächte: Ofen, Lampenöl und Klopfen, das du nicht beantworten darfst."
+      }
+    },
+    {
+      "title": "Unlit",
+      "media": "",
+      "cover": "",
+      "url": "",
+      "genre": {"en": "Top-down pixel horror", "es": "Terror pixel cenital", "pt": "Terror pixel top-down", "de": "Top-down-Pixel-Horror"},
+      "status": {"en": "In development", "es": "En desarrollo", "pt": "Em desenvolvimento", "de": "In Entwicklung"},
+      "pitch": {
+        "en": "A tall shadow moves only in darkness. Freeze it with the lantern, collect five candles and escape the house.",
+        "es": "Una sombra alta solo se mueve en la oscuridad. Congélala con la linterna, recoge cinco velas y escapa de la casa.",
+        "pt": "Uma sombra alta só se move no escuro. Congele-a com a lanterna, colete cinco velas e escape da casa.",
+        "de": "Ein großer Schatten bewegt sich nur im Dunkeln. Friere ihn mit der Laterne ein, sammle fünf Kerzen und entkomme dem Haus."
+      }
+    },
+    {
+      "title": "Last Signal",
+      "media": "",
+      "cover": "",
+      "url": "",
+      "genre": {"en": "Arcade", "es": "Arcade", "pt": "Arcade", "de": "Arcade"},
+      "status": {"en": "In development", "es": "En desarrollo", "pt": "Em desenvolvimento", "de": "In Entwicklung"},
+      "pitch": {
+        "en": "Pong played through sonar echoes from the dark. Score kills the ambient light; five points win.",
+        "es": "Pong jugado a través de ecos de sonar desde la oscuridad. Marcar apaga la luz ambiental; cinco puntos ganan.",
+        "pt": "Pong jogado através de ecos de sonar no escuro. Pontuar apaga a luz ambiente; cinco pontos vencem.",
+        "de": "Pong durch Sonar-Echos aus der Dunkelheit. Punkte löschen das Umgebungslicht; fünf Punkte gewinnen."
+      }
+    }
+  ],
+  "extraSocials": []
+}
