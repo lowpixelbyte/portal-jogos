@@ -111,10 +111,16 @@ def head(title, site, desc, url, lang, prefix, path, jsonld="", image="", robots
     return f"""<!doctype html>
 <html lang="{lang}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0b0b">
 <title>{esc(title)} | {esc(site)}</title>
 <meta name="description" content="{esc(desc)}">
 {robots_meta}
 <link rel="canonical" href="{url}">{hrefs}
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/PressStart2P.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/VT323.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css">
@@ -201,6 +207,21 @@ def main():
     OUT.mkdir()
     shutil.copytree(ROOT / "assets", OUT / "assets")
     if (ROOT / "covers").exists(): shutil.copytree(ROOT / "covers", OUT / "covers")
+    if (ROOT / "assets" / "favicon.ico").exists():
+        shutil.copyfile(ROOT / "assets" / "favicon.ico", OUT / "favicon.ico")
+    (OUT / "site.webmanifest").write_text(json.dumps({
+        "name": site["title"], "short_name": site["title"], "start_url": "/", "display": "standalone",
+        "background_color": "#0b0b0b", "theme_color": "#0b0b0b",
+        "icons": [
+            {"src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png"},
+            {"src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png"},
+            {"src": "/assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png"}]},
+        ensure_ascii=False), encoding="utf-8")
+    (OUT / "_headers").write_text(
+        "/assets/fonts/*\n  Cache-Control: public, max-age=31536000, immutable\n"
+        "/covers/*\n  Cache-Control: public, max-age=604800\n"
+        "/assets/showcase/*\n  Cache-Control: public, max-age=604800\n"
+        "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n", encoding="utf-8")
 
     cats = sorted({g["category"] for g in games if g["category"]})
     urls = []
@@ -365,6 +386,9 @@ chips.forEach(b=>b.onclick=()=>{{chips.forEach(x=>x.classList.remove('active'));
             red.append(f"{pre}/{old}/* {pre}/{new}/:splat 301")
             red.append(f"{pre}/{old} {pre}/{new}/ 301")
     (OUT / "_redirects").write_text("\n".join(red) + "\n", encoding="utf-8")
+
+    b404 = """<main class="wrap"><section class="game-head"><h1>404 — Page not found</h1><p class="desc">Esta página não existe. / This page does not exist.</p><p><a class="play-btn" href="/">▶ Home</a></p></section></main>"""
+    (OUT / "404.html").write_text(page("404 — Page not found", site["title"], "Page not found", base + "/404.html", "en", "", "/404.html", b404, robots="noindex"), encoding="utf-8")
 
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
         + "".join(f"<url><loc>{esc(u)}</loc></url>" for u in urls) + "</urlset>", encoding="utf-8")
