@@ -21,6 +21,13 @@ Site estático gerado de `games.json`. Sem servidor, sem banco.
 - Build command: `python3 scripts/build.py` · Output: `dist` · Python já vem na imagem
 - Depois: trocar `site.url` em `games.json` pela URL `*.pages.dev` (ou domínio próprio)
 
+## i18n (obrigatório)
+
+- EN é o idioma padrão (raiz `/`); versões em `/es/`, `/pt/`, `/de/`
+- **Todo texto novo** (UI, descrições, páginas) deve ser traduzido p/ es/pt/de antes do deploy:
+  campos `description_es/pt/de` + `instructions_es/pt/de` em `games.json` e dicionários `UI`/`CATS`/`STATIC` em `scripts/build.py`
+- Capas/thumbnails sempre coloridas; paleta UI permanece P&B pixel
+
 ## Regras p/ agente IA
 
 - Só editar `games.json`, `covers/`, `scripts/build.py`, `assets/style.css`
