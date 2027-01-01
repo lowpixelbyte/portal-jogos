@@ -6,14 +6,1534 @@
   },
   "games": [
     {
-      "slug": "exemplo",
-      "title": "Exemplo",
-      "description": "Primeiro jogo de teste. Apague esta entrada quando os jogos reais entrarem.",
+      "slug": "9-patch-quest",
+      "title": "9-Patch Quest",
+      "description": "9-Patch Quest is a grid logic puzzle about carving the board into perfect rectangles. Every numbered clue must end up inside one rectangle whose area matches its number, with no overlaps and no leftovers. Clean, cozy pixel puzzling across beginner, intermediate and expert boards.",
+      "category": "Puzzle",
+      "tags": [
+        "puzzle",
+        "grátis"
+      ],
+      "cover": "/covers/9-patch-quest.jpg",
+      "url": "https://playgama.ai/play/3o6lhmcx2yiola",
+      "embed": "",
+      "instructions": "Drag from a numbered clue, or from any empty cell, to draw a rectangle. The rectangle must contain exactly one number, and its area must equal that number. Rectangles cannot overlap. Right click or tap a placed rectangle to clear it. Fill the whole board to finish the level. Escape opens the menu, R reloads the level.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "abyss-rig",
+      "title": "ABYSS RIG",
+      "description": "ABYSS RIG is a physics-driven vehicle run across broken bridges above a misty abyss. Drive, brake and tilt your rig over pivot beams, sagging decks, rollers and crumbling spans. Reach the beacon, chain combos and race a friend in 2P mode.",
+      "category": "Corrida",
+      "tags": [
+        "driving",
+        "grátis"
+      ],
+      "cover": "/covers/abyss-rig.jpg",
+      "url": "https://playgama.ai/play/lnfbzaquj5myw2",
+      "embed": "",
+      "instructions": "Arrow Right/D or W accelerates, Arrow Left/A or S brakes. Arrow Up/W tilts back, Arrow Down/S tilts forward. Keep the rig balanced over gaps and moving bridges. In 2P mode, P1 uses W/S to drive and A/D to tilt, and P2 uses the arrow keys. Reach the beacon to finish the stage. Press R to retry.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "abyssal-beacon",
+      "title": "ABYSSAL BEACON",
+      "description": "Pilot a turreted tank through a dark polygon arena. Blast shapes for XP, level up, choose upgrades or an evolution, and destroy the boss before the hunters swarm you.",
       "category": "Ação",
-      "tags": ["grátis", "navegador"],
-      "cover": "",
-      "url": "https://example.com",
-      "embed": ""
+      "tags": [
+        "action",
+        "grátis"
+      ],
+      "cover": "/covers/abyssal-beacon.jpg",
+      "url": "https://playgama.ai/play/orhnypye6hccbw",
+      "embed": "",
+      "instructions": "Move with WASD or the arrow keys, aim with the mouse and hold fire (or use the touch controls). Collect XP from destroyed polygons to level up, then pick upgrades with 1/2/3 or choose an evolution at level 4. Keep moving, manage drones and hunters, and bring down the boss.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "abyssal-bridges",
+      "title": "ABYSSAL BRIDGES",
+      "description": "ABYSSAL BRIDGES is a lane-defense strategy game fought on three crumbling spans over an abyss. Spend mana to send scouts, tanks and mages down a bridge, break the enemy line and knock foes into the dark. Bridges crack, units fall, and every wave hits harder.",
+      "category": "Estratégia",
+      "tags": [
+        "strategy",
+        "grátis"
+      ],
+      "cover": "/covers/abyssal-bridges.jpg",
+      "url": "https://playgama.ai/play/x334jwzrgckp2l",
+      "embed": "",
+      "instructions": "Press 1, 2 or 3 to pick scout, tank or mage. Press Q, W or E, or the arrow keys, to pick a bridge lane, then click or tap the bridge to deploy. Mana refills over time and each unit costs mana. Press B or Space to drop a bomb that knocks enemies back. Broken bridge tiles regenerate after a while, so watch your footing. R restarts.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "abyssal-pulse",
+      "title": "abyssal pulse",
+      "description": "Pilot a lone ship through a lightless abyss. Your sonar pulse reveals the field, but every ping feeds the Leviathan. Collect cores to repair the hull and survive five minutes.",
+      "category": "Arcade",
+      "tags": [
+        "arcade",
+        "grátis"
+      ],
+      "cover": "/covers/abyssal-pulse.jpg",
+      "url": "https://playgama.ai/play/uikej2o3zuj5mq",
+      "embed": "",
+      "instructions": "Move with WASD or the arrow keys. Press Space, E or click to fire a sonar pulse. Each pulse lights the area but raises the Leviathan threat, so stay silent when it closes in. Collect glowing cores to repair the hull, avoid asteroids, and survive five minutes.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "backyard-at-war",
+      "title": "Backyard at War",
+      "description": "Turn a backyard brawl into a full war. Summon stickman units, fire the slingshot, upgrade your base and evolve through three eras while the rival pushes back. Break the enemy base to win.",
+      "category": "Estratégia",
+      "tags": [
+        "strategy",
+        "grátis"
+      ],
+      "cover": "/covers/backyard-at-war.jpg",
+      "url": "https://playgama.ai/play/emtkrs5brccmny",
+      "embed": "",
+      "instructions": "Tap or click the unit buttons (or keys 1-5 / A, W, S, Q, D) to summon units. Tap the battlefield or press Space/F to fire the slingshot. Press E to evolve your era when you can afford it. Earn points over time, upgrade your base, and destroy the rival base before yours falls.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "bellshade",
+      "title": "BELLSHADE",
+      "description": "BELLSHADE is a stealth action-platformer of moonlit contracts. Sneak through guarded courtyards and alleys, hide in hay and shadow, climb facades and take down watchmen, sentinels and hounds. When the bell tolls, escape before the hunt closes in.",
+      "category": "Ação",
+      "tags": [
+        "action",
+        "grátis"
+      ],
+      "cover": "/covers/bellshade.jpg",
+      "url": "https://playgama.ai/play/cr7fjv6i6l7i7j",
+      "embed": "",
+      "instructions": "A/D or Left/Right moves. W, Space or Up jumps. S, Down or Shift crouches and hides. E, F or click performs a contextual action: takedown or extinguish a torch. Stay out of guard sight lines and use hay, shadow, civilians and ledges to hide. The bell tolls on a timer; after your target falls, run to the exit before the escape timer ends. R retries.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "blackout-2048",
+      "title": "BLACKOUT 2048",
+      "description": "Slide glowing power tiles across a 4x4 control grid and merge matching values. Every twelfth move the lights cut out for a turn, so plan around the blackout. Reach 2048, then keep going in endless mode.",
+      "category": "Puzzle",
+      "tags": [
+        "puzzle",
+        "grátis"
+      ],
+      "cover": "/covers/blackout-2048.jpg",
+      "url": "https://playgama.ai/play/ol5qklosiorpse",
+      "embed": "",
+      "instructions": "Swipe or use the arrow keys / WASD to slide every tile. Tiles with the same value merge into one stronger tile. Every 12 moves the board blacks out for a turn. Keep space free, watch the blackout countdown, and push for 2048 and a high score.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "blackout-block",
+      "title": "BLACKOUT BLOCK",
+      "description": "Pull off a city heist during a rolling blackout. Hack terminals, grab the package, break the blockade and reach the exit before the dragnet closes. Steal vehicles, dodge flashlight patrols and keep witnesses off your trail.",
+      "category": "Ação",
+      "tags": [
+        "action",
+        "grátis"
+      ],
+      "cover": "/covers/blackout-block.jpg",
+      "url": "https://playgama.ai/play/wynbxqg3dnqvcx",
+      "embed": "",
+      "instructions": "Move with WASD or the arrow keys, aim with the mouse and use Space to act, E to interact and R to drop or ragdoll. Hack each terminal, take the package and reach the exit before the 65-second dragnet. Steal cars for speed, avoid patrol lights, and watch your HP and ammo.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "blackout-grid",
+      "title": "BLACKOUT GRID",
+      "description": "Drop trios of blocks onto an 8x8 breaker board. Complete rows and columns to clear them, crack unstable blocks and keep the lights from burning out. Play a relaxed classic run or race a timed countdown.",
+      "category": "Puzzle",
+      "tags": [
+        "puzzle",
+        "grátis"
+      ],
+      "cover": "/covers/blackout-grid.jpg",
+      "url": "https://playgama.ai/play/rz6nu3ftce3pqs",
+      "embed": "",
+      "instructions": "Drag the three pieces from the tray onto the board, or use the keyboard cursor. Fill a full row or column to clear it. Cracked blocks need two clears. Burned-out cells repair when you clear their line. If nothing fits, the run ends; in timed mode, watch the clock.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "blackout-run",
+      "title": "BLACKOUT RUN",
+      "description": "Sprint through a collapsing dark world with a tightening dust wave at your heels. Jump the hazards, keep your run clean, and push your distance record while the wind shifts around you.",
+      "category": "Corrida",
+      "tags": [
+        "runner",
+        "grátis"
+      ],
+      "cover": "/covers/blackout-run.jpg",
+      "url": "https://playgama.ai/play/dxq4rkgfwdhwux",
+      "embed": "",
+      "instructions": "Press Space, the up arrow, W or tap and hold to jump; release early for a shorter jump. Time your jumps over obstacles, keep a clean run for a score multiplier, and stay ahead of the dust wave. The farther you run, the higher your score.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "blackout-ward",
+      "title": "BLACKOUT WARD",
+      "description": "Top-down survival horror. Hold the ward, barricade the doors and survive 90 seconds until extraction. The lights die at the 30-second mark.",
+      "category": "Terror",
+      "tags": [
+        "horror",
+        "grátis"
+      ],
+      "cover": "/covers/blackout-ward.jpg",
+      "url": "https://playgama.ai/play/tpfqoyv5pdv5vg",
+      "embed": "",
+      "instructions": "Move with WASD or the arrow keys and aim the flashlight with the pointer. Press E to barricade doors and drag crates. Infected react to noise, so watch the sound rings. Survive 90 seconds, make it through the 30-second blackout, then reach extraction.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "blind-pendulum",
+      "title": "Blind Pendulum",
+      "description": "Swing down an endless industrial shaft on a magnetic cable. Let go at the last second for a huge freefall multiplier, but slam a wall and the descent is over.",
+      "category": "Arcade",
+      "tags": [
+        "arcade",
+        "grátis"
+      ],
+      "cover": "/covers/blind-pendulum.jpg",
+      "url": "https://playgama.ai/play/udn7tfbloasdj6",
+      "embed": "",
+      "instructions": "Hold click or Space to lock the cable onto a beam, release to fall, and press A/D to swing. The longer you freefall, the higher the multiplier, but a hard wall hit kills. Brake at the last second for bonus score.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "blind-step",
+      "title": "BLIND STEP",
+      "description": "BLIND STEP is a deceptive puzzle-platformer where the room lies to you. False light, shadow floors, phantom spikes and a stalker that freezes when watched. Learn each trick, reach the door, and bring a friend in 2-player co-op.",
+      "category": "Puzzle",
+      "tags": [
+        "puzzle",
+        "grátis"
+      ],
+      "cover": "/covers/blind-step.jpg",
+      "url": "https://playgama.ai/play/qgrujteet7nseb",
+      "embed": "",
+      "instructions": "A/D or Left/Right moves, W, Space or Up jumps. In 1P mode both WASD and the arrow keys work. In 2P co-op, P1 uses WASD plus Space and P2 uses IJKL or the arrow keys. Not everything that glows is safe and not every floor holds. Watch the room, learn its trick, and reach the exit door. R restarts the room.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "bulk-or-bust",
+      "title": "Bulk or Bust",
+      "description": "Bulk or Bust is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mobil",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/bulk-or-bust.jpg",
+      "url": "https://playgama.ai/play/ws24syzyvwh7xu",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "bumper-ragdoll-blitz",
+      "title": "Bumper Ragdoll Blitz",
+      "description": "Bumper Ragdoll Blitz is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop a",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/bumper-ragdoll-blitz.jpg",
+      "url": "https://playgama.ai/play/r4akjkh57vl3mo",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "canyon-blackout",
+      "title": "Canyon Blackout",
+      "description": "Ride into a darkened canyon and hunt every elite target before the 180-second siege closes the exit. Shoot, throw the lasso and use the headlight to read the terrain.",
+      "category": "Ação",
+      "tags": [
+        "action",
+        "grátis"
+      ],
+      "cover": "/covers/canyon-blackout.jpg",
+      "url": "https://playgama.ai/play/iagc2bocbwoopi",
+      "embed": "",
+      "instructions": "Move with WASD or the arrow keys, aim with the mouse and shoot with the left button (or use the touch controls). Press E to throw the lasso, hold Shift or Space to sprint, and watch the siege timer. Clear all elites to survive; the last one brings a sandstorm. R restarts.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "cargo-in-the-mist",
+      "title": "Cargo in the Mist",
+      "description": "Command a small band of soldiers against waves of enemies emerging from the mist. Set the rally point, call the right order at the right moment, and keep your line alive.",
+      "category": "Estratégia",
+      "tags": [
+        "strategy",
+        "grátis"
+      ],
+      "cover": "/covers/cargo-in-the-mist.jpg",
+      "url": "https://playgama.ai/play/j4zvaogryrv56m",
+      "embed": "",
+      "instructions": "Drag anywhere on the battlefield to move the rally point. Use the four order buttons, or 1-4 / Q W E R: rally, volley, taunt and charge. Left and right arrows or A/D nudge the rally point. Clear each wave before your soldiers fall.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "chain-chaos",
+      "title": "Chain Chaos",
+      "description": "Ragdoll smash-'em-up across themed rooms. Break enough props to clear each level before time runs out.",
+      "category": "Arcade",
+      "tags": [
+        "arcade",
+        "grátis"
+      ],
+      "cover": "/covers/chain-chaos.jpg",
+      "url": "https://playgama.ai/play/ssqhav2bzfgmo7",
+      "embed": "",
+      "instructions": "Drag to fling your stickman, or move with WASD/arrow keys and Space. Smash the props to fill the goal meter. Press R to restart and M to mute.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "chainbound-fling",
+      "title": "CHAINBOUND FLING",
+      "description": "CHAINBOUND FLING is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and m",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/chainbound-fling.jpg",
+      "url": "https://playgama.ai/play/n4qq6nh4dlfzye",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "chainfling",
+      "title": "CHAINFLING",
+      "description": "CHAINFLING is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mobile,",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/chainfling.jpg",
+      "url": "https://playgama.ai/play/hvhoai776t6l22",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "chasmspan",
+      "title": "ChasmSpan",
+      "description": "Build a bridge across a chasm with planks, wood beams and steel cables, then watch your survivors cross it. Physics decides if your design holds.",
+      "category": "Puzzle",
+      "tags": [
+        "puzzle",
+        "grátis"
+      ],
+      "cover": "/covers/chasmspan.jpg",
+      "url": "https://playgama.ai/play/3g5vfa6jksusr3",
+      "embed": "",
+      "instructions": "Pick a material, drag from one anchor to another to place a beam, and erase mistakes. Mind the budget: every beam costs. Start the simulation to let runners, injured survivors and the supply cart cross. Retry and rebuild if the bridge snaps.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "chroma-slide",
+      "title": "CHROMA SLIDE",
+      "description": "Slide a paintball through a dark maze and paint every walkable tile. Shifting barriers move when you change direction, and paint bombs cover a 3x3 area. Clear all 16 hand-built levels.",
+      "category": "Puzzle",
+      "tags": [
+        "puzzle",
+        "grátis"
+      ],
+      "cover": "/covers/chroma-slide.jpg",
+      "url": "https://playgama.ai/play/k7rcc7lq2jqzoe",
+      "embed": "",
+      "instructions": "Use the arrow keys, WASD or a swipe to slide. The paintball keeps moving until a wall or barrier stops it. Changing direction shifts barriers one step along their track. Press Space or E to use a paint bomb. Paint every walkable tile to finish the level.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "claw-rubble",
+      "title": "Claw & Rubble",
+      "description": "Claw & Rubble is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mobi",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/claw-rubble.jpg",
+      "url": "https://playgama.ai/play/l5f6givefjaebn",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "corebreach",
+      "title": "COREBREACH",
+      "description": "Blast through the orbital shields of a living planet and expose its core. Three weapons, limited charges, one cycle after another.",
+      "category": "Tiro",
+      "tags": [
+        "shooting",
+        "grátis"
+      ],
+      "cover": "/covers/corebreach.jpg",
+      "url": "https://playgama.ai/play/smll4fxcwiozvd",
+      "embed": "",
+      "instructions": "Aim with the mouse or your finger and fire. Switch weapons with 1, 2, 3 or the mouse wheel: kinetic, beam and singularity. Break the shields, hit the core during its exposed window, and spend your charges wisely. Dodge eruptions and debris between shots.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "counter-balance",
+      "title": "COUNTER BALANCE",
+      "description": "COUNTER BALANCE is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mo",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/counter-balance.jpg",
+      "url": "https://playgama.ai/play/e4l2jusxzmho3t",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "crimson-threshold",
+      "title": "Crimson Threshold",
+      "description": "A ragdoll platformer inside a chamber that keeps shifting. Collect fragments in the dark, keep the lamps alive, and survive cycle after cycle.",
+      "category": "Ação",
+      "tags": [
+        "action",
+        "grátis"
+      ],
+      "cover": "/covers/crimson-threshold.jpg",
+      "url": "https://playgama.ai/play/rc2ss2ollpqfv7",
+      "embed": "",
+      "instructions": "Move with A/D or the arrow keys, jump with Space/W, crouch with S, and pulse the prism with E or Shift. The prism flips gravity and solidifies phase bridges for a short window, then recharges. Collect fragments, avoid spikes and beams, and watch for the next chamber rule before it hits.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "dawnbreak-volley",
+      "title": "Dawnbreak Volley",
+      "description": "A turn-based archery duel at dawn. Read the wind, set your angle and power, and put the arrow where it counts.",
+      "category": "Esportes",
+      "tags": [
+        "sports",
+        "grátis"
+      ],
+      "cover": "/covers/dawnbreak-volley.jpg",
+      "url": "https://playgama.ai/play/muyxedeooa6pxb",
+      "embed": "",
+      "instructions": "Drag to aim and set power, then release to shoot. Arrows drift with the wind, so adjust for the gusts each turn. Hit the head, torso or legs for different damage; a wall or ground hit wastes the shot. Duel the AI or a friend in 2-player mode.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "deadlight-watch",
+      "title": "DEADLIGHT WATCH",
+      "description": "Night-watch sniper with a scope and a clue. Identify the anomaly in the street below, take the shot, or hold fire when the target is innocent.",
+      "category": "Tiro",
+      "tags": [
+        "shooting",
+        "grátis"
+      ],
+      "cover": "/covers/deadlight-watch.jpg",
+      "url": "https://playgama.ai/play/3ymbbpisy65x63",
+      "embed": "",
+      "instructions": "Move the scope with the mouse or drag on touch, hold your breath to steady it, and fire only when you are sure. Read each night's clue: sometimes the right call is to hold fire. Shots cost ammo, innocents cost lives, and every night ends when the dawn clock runs out.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "do-not-open",
+      "title": "DO NOT OPEN",
+      "description": "A dark CRT terminal puzzle. Break the cracked seal, drag the broken letters and modules into place, and open the containment door before the signal is lost. Three secrets hide in the static.",
+      "category": "Terror",
+      "tags": [
+        "horror",
+        "grátis"
+      ],
+      "cover": "/covers/do-not-open.jpg",
+      "url": "https://playgama.ai/play/4fhnxmbt4phmnd",
+      "embed": "",
+      "instructions": "Drag the cracked letters, exit button and sound module with the mouse or touch. Break the seal to open the door. Enter or Space confirms, R retries a run, Esc opens the menu.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "dusk-plank",
+      "title": "DUSK PLANK",
+      "description": "DUSK PLANK is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mobile,",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/dusk-plank.jpg",
+      "url": "https://playgama.ai/play/jvg6thmqbl7rrz",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "dusk-wager",
+      "title": "Dusk Wager",
+      "description": "Dusk Wager is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mobile,",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/dusk-wager.jpg",
+      "url": "https://playgama.ai/play/fnzpi3nd3b6cat",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "eightfold-descent",
+      "title": "Eightfold Descent",
+      "description": "Eightfold Descent is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and ",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/eightfold-descent.jpg",
+      "url": "https://playgama.ai/play/bwnde6mn5rwmt6",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "ember-bearer",
+      "title": "EMBER BEARER",
+      "description": "EMBER BEARER is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mobil",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/ember-bearer.jpg",
+      "url": "https://playgama.ai/play/fsg5uiavdpjwjn",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "ember-vigil",
+      "title": "EMBER VIGIL",
+      "description": "A side-view battle over ore and flame. Mine, train, and hold the line while you personally steer one soldier in the fight.",
+      "category": "Estratégia",
+      "tags": [
+        "strategy",
+        "grátis"
+      ],
+      "cover": "/covers/ember-vigil.jpg",
+      "url": "https://playgama.ai/play/wae2wzoy3o2nwi",
+      "embed": "",
+      "instructions": "Mine ore with your workers, then train units with Q, W, E, R and T: miner, shield, archer, lantern and breaker. Set posture with 1, 2, 3 (retreat, defend, advance). Take direct control with Tab, move with A/D, attack with Space/J, dash with Shift/K. Destroy the enemy statue before yours falls.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "ember-watch",
+      "title": "Ember Watch",
+      "description": "Survive the night with a living campfire. Guide your flame cursor over enemies, gather wood and kindling from resource nodes, recruit allies and pick dawn perks. Each night grows darker and the waves grow stronger.",
+      "category": "Estratégia",
+      "tags": [
+        "strategy",
+        "grátis"
+      ],
+      "cover": "/covers/ember-watch.jpg",
+      "url": "https://playgama.ai/play/zvoxgs4bvoilpg",
+      "embed": "",
+      "instructions": "Move the flame cursor with the mouse, touch or stick. Hold Space or press the flare button to burn when wood is available. Recruit allies and build defenses between waves. Choose one of three perks at dawn with 1, 2 or 3. R restarts, Esc closes menus.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "flare-duel",
+      "title": "Flare Duel",
+      "description": "Flare Duel is a turn-based artillery duel in the dark. Aim, charge your shot and trade flares, mortars and cluster rounds with a rival across a destructible arena. Spend stamina wisely, grab buffs and survive round after round.",
+      "category": "Estratégia",
+      "tags": [
+        "strategy",
+        "grátis"
+      ],
+      "cover": "/covers/flare-duel.jpg",
+      "url": "https://playgama.ai/play/ihe3ombsgdv775",
+      "embed": "",
+      "instructions": "A/D aims left and right, W/S adjusts the angle. Hold the fire button to charge power, then release to shoot. Switch between flare, mortar and cluster rounds. Each shot costs stamina, which refills over time. Use double, damage and radius buffs when they appear. Hit the rival while keeping your own ground, and win the round before it wins you.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "fog-mart-06-00",
+      "title": "FOG MART: 06:00",
+      "description": "A 78-second night shift in a foggy store. Serve customers at the shelves, keep the combo alive and survive three blackout zones as the fog rolls in. Lose all three hearts and the shift is over.",
+      "category": "Arcade",
+      "tags": [
+        "arcade",
+        "grátis"
+      ],
+      "cover": "/covers/fog-mart-06-00.jpg",
+      "url": "https://playgama.ai/play/5kpil76wpgrhtg",
+      "embed": "",
+      "instructions": "Move with WASD or the arrow keys. Dash with Space or Shift. Walk to customers and items to serve them before they leave. R restarts the shift, M mutes sound. Survive until 06:00 to clear the shift.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "frostline-dash",
+      "title": "FROSTLINE DASH",
+      "description": "FROSTLINE DASH is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mob",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/frostline-dash.jpg",
+      "url": "https://playgama.ai/play/25skq3msf5ra4r",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "gloom-mice",
+      "title": "Gloom Mice",
+      "description": "Build plank, crate and spring paths through five dark attic rooms and lead each ragdoll mouse from the glowing cheese to the burrow before the timer runs out.",
+      "category": "Puzzle",
+      "tags": [
+        "puzzle",
+        "grátis"
+      ],
+      "cover": "/covers/gloom-mice.jpg",
+      "url": "https://playgama.ai/play/kh6mz3ipt724hr",
+      "embed": "",
+      "instructions": "Move with WASD or arrow keys and jump with Space. Press 1, 2 or 3 to choose a plank, crate or coil spring, click to place it and R to rotate. Guide the mice to the cheese, then to the burrow. Props placed outside your flashlight beam are unstable, so build in the light. Each room has a time limit and a twist. Clear all five rooms.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "gravity-snap",
+      "title": "GRAVITY SNAP",
+      "description": "GRAVITY SNAP is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mobil",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/gravity-snap.jpg",
+      "url": "https://playgama.ai/play/lykcapzclordso",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "greed-in-the-gloom",
+      "title": "Greed in the Gloom",
+      "description": "A ragdoll platformer in a shifting haunted manor: collect wishes, bank score at the hearth and escape the Echo while the manor keeps changing its rules.",
+      "category": "Arcade",
+      "tags": [
+        "arcade",
+        "grátis"
+      ],
+      "cover": "/covers/greed-in-the-gloom.jpg",
+      "url": "https://playgama.ai/play/qyfvesemrkyqmg",
+      "embed": "",
+      "instructions": "Move with A/D or the arrow keys, jump with Space and use Shift for a ragdoll impulse. Collect wishes, then bank them at the hearth to keep your score. The Echo cannot be killed, so keep moving. Every ten seconds the manor changes a rule: fragile gravity, unstable lights or fleeing rooms. Chain wishes to raise your multiplier.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "gulp-knot",
+      "title": "GULP KNOT",
+      "description": "GULP KNOT is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mobile, ",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/gulp-knot.jpg",
+      "url": "https://playgama.ai/play/2pqbkk7cirnofy",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "gulp-squeeze",
+      "title": "GULP & SQUEEZE",
+      "description": "GULP & SQUEEZE is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mob",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/gulp-squeeze.jpg",
+      "url": "https://playgama.ai/play/lvsrjtq34pw2ei",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "hearth-frenzy",
+      "title": "Hearth Frenzy",
+      "description": "A cozy-frenzied platformer with a stickman ragdoll. Run, fling and flip gravity to collect stars and hearts while dodging hazards. Three lives, rising score and a crown for the best run.",
+      "category": "Arcade",
+      "tags": [
+        "arcade",
+        "grátis"
+      ],
+      "cover": "/covers/hearth-frenzy.jpg",
+      "url": "https://playgama.ai/play/4mwsztdqp4rs4l",
+      "embed": "",
+      "instructions": "Move with A/D or the arrow keys. Jump or fling with Space, W or Up. Collect stars and hearts, avoid hazards. M mutes sound. R retries after game over.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "hollow-wall",
+      "title": "hollow wall",
+      "description": "Breakout inside the walls of a haunted apartment block: smash bricks, uncover the hidden key and open the door while something on the other side listens.",
+      "category": "Terror",
+      "tags": [
+        "horror",
+        "grátis"
+      ],
+      "cover": "/covers/hollow-wall.jpg",
+      "url": "https://playgama.ai/play/neplaskcl6ufr7",
+      "embed": "",
+      "instructions": "Move the paddle with the mouse, A/D or the arrow keys, then launch the ball to break the wall. Sturdy bricks need two hits and some bricks cannot be broken at all. Cursed bricks cut all sound to dead silence, and hidden bricks can contain a key, a message or a watching eye. Find the key brick, catch the key and reach the door. When something knocks, stop moving.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "iron-claw-gambit",
+      "title": "Iron Claw Gambit",
+      "description": "Iron Claw Gambit is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and m",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/iron-claw-gambit.jpg",
+      "url": "https://playgama.ai/play/3wizn3xyxo5l5b",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "iron-siege",
+      "title": "Iron Siege",
+      "description": "A pixel-art siege tug-of-war: spawn ragdoll units, capture the shrine in the middle and topple the enemy castle before yours falls.",
+      "category": "Estratégia",
+      "tags": [
+        "strategy",
+        "grátis"
+      ],
+      "cover": "/covers/iron-siege.jpg",
+      "url": "https://playgama.ai/play/unl5jz4bonwrji",
+      "embed": "",
+      "instructions": "Use the unit buttons or their shortcuts to send FAST, TANK and RANGE units toward the enemy. Units cost gold, and kills plus the shrine bring more. Capture the shrine for energy, upgrade generators for income and destroy the enemy castle before it breaks yours. Open the How to Play card in game for the exact keys.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "lantern-leap",
+      "title": "Lantern Leap",
+      "description": "A dark-marsh hopper: cross traffic, logs and lily pads, fill all three nests and survive owls and prowlers.",
+      "category": "Arcade",
+      "tags": [
+        "arcade",
+        "grátis"
+      ],
+      "cover": "/covers/lantern-leap.jpg",
+      "url": "https://playgama.ai/play/6frafdppkenbma",
+      "embed": "",
+      "instructions": "Move your frog with the arrow keys and hop lane by lane. Watch traffic on the road and logs and lily pads in the river. Reach each of the three nests to fill it, then return out for the next one. Owls and prowlers hunt you in the dark, so time your moves. Press Space to start or retry.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "lantern-siege",
+      "title": "Lantern Siege",
+      "description": "A light-based siege game: send units between posts, capture the yard and out-light the rival faction through stages with night twists.",
+      "category": "Estratégia",
+      "tags": [
+        "strategy",
+        "grátis"
+      ],
+      "cover": "/covers/lantern-siege.jpg",
+      "url": "https://playgama.ai/play/d7ekjtwn47omww",
+      "embed": "",
+      "instructions": "Select one of your posts with the mouse or the number keys, then send units to another post. Units capture neutral and enemy posts and keep your lights on. The yard changes with night twists like bell rush and blackout. Hold more lit posts than the rival and clear the stage.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "last-breaker",
+      "title": "LAST BREAKER",
+      "description": "Arena survival with a breaker box: keep the lights on, flip the switch and fight the dark with shotgun, railgun and flamethrower pickups.",
+      "category": "Ação",
+      "tags": [
+        "action",
+        "grátis"
+      ],
+      "cover": "/covers/last-breaker.jpg",
+      "url": "https://playgama.ai/play/c4kt37gdx6xz2a",
+      "embed": "",
+      "instructions": "Move with WASD or the arrow keys, aim and fire with the mouse, and use Space or E for actions. Flip the breaker when the lights go out and plant explosive barrels near it. Pick up weapons like the shotgun, railgun and flamethrower. R restarts and M mutes. Survive the arena as long as you can.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "last-check-in",
+      "title": "LAST CHECK-IN",
+      "description": "Night-shift hotel arcade. Seat guests on lit sofas, spot imposters and survive the blackout cycles. Play it free in your browser.",
+      "category": "Arcade",
+      "tags": [
+        "arcade",
+        "grátis"
+      ],
+      "cover": "/covers/last-check-in.jpg",
+      "url": "https://playgama.ai/play/v7itbwfpvegzcp",
+      "embed": "",
+      "instructions": "Move with W/S or the arrow keys, seat guests with Space or a click, continue with Enter, retry with R and mute with M. Expel imposters before tension maxes out.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "last-pose",
+      "title": "LAST POSE",
+      "description": "LAST POSE is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mobile, ",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/last-pose.jpg",
+      "url": "https://playgama.ai/play/jzzphq2m2rfvdf",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "limit-dodge",
+      "title": "Limit Dodge",
+      "description": "A three-lane near-miss runner: dodge hazards, graze them to build a multiplier up to 99x and unlock new scarves.",
+      "category": "Corrida",
+      "tags": [
+        "runner",
+        "grátis"
+      ],
+      "cover": "/covers/limit-dodge.jpg",
+      "url": "https://playgama.ai/play/qwqgxxusxvlo72",
+      "embed": "",
+      "instructions": "Switch lanes with W/S, Up/Down or a tap. Dodge every hazard. A near miss builds your multiplier up to 99x, but one hit ends the run. Use the HUD buttons to mute, reduce screen shake, restart or change your unlocked scarf.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "lumen-crew",
+      "title": "LUMEN CREW",
+      "description": "LUMEN CREW is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mobile,",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/lumen-crew.jpg",
+      "url": "https://playgama.ai/play/izcvhcqqvr3igp",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "midnight-workshop",
+      "title": "Midnight Workshop",
+      "description": "A lantern-lit stealth adventure in a clockmaker's workshop: gather gears, find the Solstice Key and escape the Presence before midnight.",
+      "category": "Aventura",
+      "tags": [
+        "adventure",
+        "grátis"
+      ],
+      "cover": "/covers/midnight-workshop.jpg",
+      "url": "https://playgama.ai/play/ht3pqyk75v5mbd",
+      "embed": "",
+      "instructions": "Move with A/D or the arrow keys, jump with W/Up, crouch with S/Down, toggle the lantern with F or Space and interact with E. Collect the gears, open the gate, find the Solstice Key and escape the Presence before midnight. It hears your steps in the dark and follows your lantern light.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "misthook",
+      "title": "MISTHOOK",
+      "description": "MISTHOOK is a one-button swinging arcade game set over a misty abyss. Hold to hook the nearest lamplit post and swing, release to fly. Chain momentum across fragile hooks, bounce cables and gusty wind to reach the exit beacon. Five handcrafted stages teach each mechanic, then an endless procedural n",
+      "category": "Arcade",
+      "tags": [
+        "arcade",
+        "grátis"
+      ],
+      "cover": "/covers/misthook.jpg",
+      "url": "https://playgama.ai/play/37bkblxndjwewe",
+      "embed": "",
+      "instructions": "Hold click, tap or Space to grapple the nearest anchor and swing. Release to let go and fly forward. Fragile hooks break after about a second, so do not linger. Bounce cables under you launch you upward. Wind gusts push you mid-swing. Reach the exit beacon to clear the stage.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "moth-in-the-dark",
+      "title": "moth in the dark",
+      "description": "Guide a moth through the dark halls of an abandoned building. Flap to stay aloft and thread the gaps between walls. Every ten points the lights cut out for a heartbeat, so keep your rhythm through the blackout.",
+      "category": "Arcade",
+      "tags": [
+        "arcade",
+        "grátis"
+      ],
+      "cover": "/covers/moth-in-the-dark.jpg",
+      "url": "https://playgama.ai/play/edj4x3tk33iona",
+      "embed": "",
+      "instructions": "Tap or press Space to flap. Fly through the lit window gaps without touching the walls. Each ten points triggers a short blackout - hold your rhythm until the light returns.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "neon-vault",
+      "title": "NEON VAULT",
+      "description": "NEON VAULT is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mobile,",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/neon-vault.jpg",
+      "url": "https://playgama.ai/play/fgnuswuiczav3q",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "nightbeam-trials",
+      "title": "NIGHTBEAM TRIALS",
+      "description": "NIGHTBEAM TRIALS is a side-scrolling moto trials game through nine dark industrial stages. Throttle, brake and shift your weight to clear ramps, seesaws, oil slicks, steam vents and blackout bridges. Keep the bike upright, land clean and beat your best time.",
+      "category": "Bike",
+      "tags": [
+        "bike",
+        "grátis"
+      ],
+      "cover": "/covers/nightbeam-trials.jpg",
+      "url": "https://playgama.ai/play/np4c5rg3khda2u",
+      "embed": "",
+      "instructions": "Up/W or the gas button accelerates. Down/S or the brake button slows and reverses. Left/A leans back, Right/D leans forward. Lean in the air to control flips and land on both wheels. Avoid spikes, oil and blackout sections. Reach the finish before the timer runs out. Press R to retry after a crash.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "nightline",
+      "title": "NIGHTLINE",
+      "description": "A two-lane night drive. Weave through traffic, grab boosts and shields, and chase the score while the road keeps coming. Nitro burns fuel for speed; one crash and the run is over.",
+      "category": "Corrida",
+      "tags": [
+        "driving",
+        "grátis"
+      ],
+      "cover": "/covers/nightline.jpg",
+      "url": "https://playgama.ai/play/22nb4u32f6czsc",
+      "embed": "",
+      "instructions": "Player 1 uses W/A/S/D, player 2 uses the arrow keys. Space or Left Shift triggers nitro. M mutes sound. Survive as long as possible and beat the best score.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "nightlink-2048",
+      "title": "NIGHTLINK 2048",
+      "description": "A neon 2048 puzzle set on a night road. Slide numbered tiles to merge matching values, build the 2048 tile and chase a high score before the board fills.",
+      "category": "Merge",
+      "tags": [
+        "merge",
+        "grátis"
+      ],
+      "cover": "/covers/nightlink-2048.jpg",
+      "url": "https://playgama.ai/play/yvrel2livljp2w",
+      "embed": "",
+      "instructions": "Slide tiles with the arrow keys. Matching numbers merge into one. Reach 2048 to win, or keep going for a higher score. R restarts, Esc opens settings.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "pitchblack-watch",
+      "title": "Pitchblack Watch",
+      "description": "Hold a fortress through five waves of night creatures. Raise walls in three lanes, recruit spearmen and archers, and spend wood and stone on repairs and upgrades. When the blackout hits, light flares bring the battlefield back into view.",
+      "category": "Estratégia",
+      "tags": [
+        "strategy",
+        "grátis"
+      ],
+      "cover": "/covers/pitchblack-watch.jpg",
+      "url": "https://playgama.ai/play/jmnb4s2f6ucrdw",
+      "embed": "",
+      "instructions": "Pick a lane, then recruit defenders, arm wall tools and launch flares with the keys or the on-screen buttons. Spend wood and stone to repair or upgrade walls. Survive all five waves to win.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "pixel-count",
+      "title": "Pixel Count",
+      "description": "Count the objects in each colorful scene and tap them one by one. Farm animals, fruit, bugs and more fill hand-made pixel levels. Finish quickly and accurately to earn three stars.",
+      "category": "Puzzle",
+      "tags": [
+        "puzzle",
+        "grátis"
+      ],
+      "cover": "/covers/pixel-count.jpg",
+      "url": "https://playgama.ai/play/vuxsxkflqlinia",
+      "embed": "",
+      "instructions": "Tap every object on screen to count it. The counter shows how many you have found. Clear the level to earn one to three stars based on speed and stray taps.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "postman-duck-loop",
+      "title": "Postman Duck Loop",
+      "description": "Play a postal duck choosing routes through three panels of a comic neighborhood. Pick a panel before the timer runs out and see where the delivery takes you. Loops get faster, anomalies appear, and many endings hide in the branches.",
+      "category": "Aventura",
+      "tags": [
+        "adventure",
+        "grátis"
+      ],
+      "cover": "/covers/postman-duck-loop.jpg",
+      "url": "https://playgama.ai/play/g32kj6a5qukajc",
+      "embed": "",
+      "instructions": "Choose one of the panels before the timer empties. Faster choices score more. Reach endings to unlock them in your collection.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "ragdoll-rampart-2",
+      "title": "RAGDOLL RAMPART 2",
+      "description": "RAGDOLL RAMPART 2 is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and ",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/ragdoll-rampart-2.jpg",
+      "url": "https://playgama.ai/play/foiwbvxsmfvzdz",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "ragdoll-rampart-3",
+      "title": "RAGDOLL RAMPART 3",
+      "description": "RAGDOLL RAMPART 3 is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and ",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/ragdoll-rampart-3.jpg",
+      "url": "https://playgama.ai/play/gy7mak4fupek6q",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "ragdoll-rampart-4",
+      "title": "RAGDOLL RAMPART 4",
+      "description": "RAGDOLL RAMPART 4 is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and ",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/ragdoll-rampart-4.jpg",
+      "url": "https://playgama.ai/play/4x3relfax4bztk",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "ragdoll-rampart",
+      "title": "RAGDOLL RAMPART",
+      "description": "RAGDOLL RAMPART is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mo",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/ragdoll-rampart.jpg",
+      "url": "https://playgama.ai/play/n2pjfuyabkpcnm",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "rail-fury",
+      "title": "Rail Fury",
+      "description": "Ride neon rails at full speed. Switch lanes, jump hazards and grab coins to keep the run going. Unlock scarves as you push your score higher.",
+      "category": "Corrida",
+      "tags": [
+        "runner",
+        "grátis"
+      ],
+      "cover": "/covers/rail-fury.jpg",
+      "url": "https://playgama.ai/play/jc2467dq26iuyp",
+      "embed": "",
+      "instructions": "Swipe up or down, or tap a lane, to switch rails. Tap or press Up to jump. Collect coins, dodge hazards, and keep the run alive.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "rail-overload",
+      "title": "Rail Overload",
+      "description": "Survive a neon rail grind packed with hazards, pickups and boss trains. Collect XP orbs to level up and choose upgrades like drone, bolt, saw, shield, magnet and turbo. Each run gets faster and meaner.",
+      "category": "Ação",
+      "tags": [
+        "action",
+        "grátis"
+      ],
+      "cover": "/covers/rail-overload.jpg",
+      "url": "https://playgama.ai/play/cswjiyj5ddhivl",
+      "embed": "",
+      "instructions": "Stay on the rails, dodge hazards, and grab XP orbs. Choose an upgrade when you level up. Fight the boss trains and see how far you can ride.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "ring-reroute",
+      "title": "RING & REROUTE",
+      "description": "RING & REROUTE is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mob",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/ring-reroute.jpg",
+      "url": "https://playgama.ai/play/odtj2uzmijkyjd",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "scarf-blob",
+      "title": "SCARF BLOB",
+      "description": "SCARF BLOB is a fast, pick-up-and-play action game built around fast reactions, hazards and score chasing. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mobile, and tracks your best",
+      "category": "Ação",
+      "tags": [
+        "action",
+        "grátis"
+      ],
+      "cover": "/covers/scarf-blob.jpg",
+      "url": "https://playgama.ai/play/5hflodfkdysyc3",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "shadow-at-the-exit",
+      "title": "shadow at the exit",
+      "description": "Escape a shadowed facility with nothing but a flashlight. Collect 3 fuses, sweep your beam over lying walls, and find the exit door before the dark closes in.",
+      "category": "Ação",
+      "tags": [
+        "action",
+        "grátis"
+      ],
+      "cover": "/covers/shadow-at-the-exit.jpg",
+      "url": "https://playgama.ai/play/ymj37k5stzdor5",
+      "embed": "",
+      "instructions": "Move with A/D or arrow keys. Jump with Space or W. Aim the flashlight with the mouse, touch or stick. Collect 3 fuses to unlock the exit, then reach the door. R retries, Esc opens the menu, M mutes sound.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "shadow-on-the-eve",
+      "title": "Shadow on the Eve",
+      "description": "Spend a tense Christmas Eve in a dark house with only a lantern. Search the corridor for the golden key, keep the flame fed with batteries, and avoid the presence that stalks the floor. Three endings wait behind the locked door.",
+      "category": "Terror",
+      "tags": [
+        "horror",
+        "grátis"
+      ],
+      "cover": "/covers/shadow-on-the-eve.jpg",
+      "url": "https://playgama.ai/play/o437f75fjcufmg",
+      "embed": "",
+      "instructions": "Move with WASD or the arrow keys, interact with E, and manage the lantern. Find batteries and the golden key, unlock the corridor door, and survive until midnight.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "shadow-spire",
+      "title": "Shadow Spire",
+      "description": "Defend a spire against waves of balloons winding along a rug path. Build and upgrade towers on woven coasters, and keep the lamps burning because darkness weakens your range and power. Survive every wave to see victory.",
+      "category": "Estratégia",
+      "tags": [
+        "strategy",
+        "grátis"
+      ],
+      "cover": "/covers/shadow-spire.jpg",
+      "url": "https://playgama.ai/play/npgusov3n72gr7",
+      "embed": "",
+      "instructions": "Place towers on the build spots and upgrade them between waves. Relight lamps when balloons slip through. Start the next wave when you are ready.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "shove-wall",
+      "title": "SHOVE WALL",
+      "description": "SHOVE WALL is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mobile,",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/shove-wall.jpg",
+      "url": "https://playgama.ai/play/a7xezy2qambp2c",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "signal-in-the-dark",
+      "title": "SIGNAL IN THE DARK",
+      "description": "A light-in-the-dark action game across sectors. Move through the gloom, shove and shoot to clear the path, and manage your light as the levels grow darker.",
+      "category": "Ação",
+      "tags": [
+        "action",
+        "grátis"
+      ],
+      "cover": "/covers/signal-in-the-dark.jpg",
+      "url": "https://playgama.ai/play/a36yk2dxg77dsh",
+      "embed": "",
+      "instructions": "Move with WASD or the arrow keys. Space, E or K shoves, J shoots. R restarts the run, M mutes sound, Esc or P opens settings.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "silent-alibi",
+      "title": "SILENT ALIBI",
+      "description": "Detective deduction puzzle. Read shadows and clues in each case, then name the culprit.",
+      "category": "Puzzle",
+      "tags": [
+        "puzzle",
+        "grátis"
+      ],
+      "cover": "/covers/silent-alibi.jpg",
+      "url": "https://playgama.ai/play/7kct7mheubsxsc",
+      "embed": "",
+      "instructions": "Choose a case, drag the trigger prop to test each suspect and watch the shadows on the wall. Pick the suspect who did it. Press Next to move on.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "snapstack-tower",
+      "title": "Snapstack Tower",
+      "description": "Snapstack Tower is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mo",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/snapstack-tower.jpg",
+      "url": "https://playgama.ai/play/5e5eq4yuypel5t",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "sower-s-wild-hand",
+      "title": "Sower's Wild Hand",
+      "description": "Sower's Wild Hand is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and ",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/sower-s-wild-hand.jpg",
+      "url": "https://playgama.ai/play/dl26nutovgycqy",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "spade-vault",
+      "title": "Spade Vault",
+      "description": "Spade Vault is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mobile",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/spade-vault.jpg",
+      "url": "https://playgama.ai/play/7lr56iliukhrla",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "stillbow",
+      "title": "STILLBOW",
+      "description": "STILLBOW is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mobile, a",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/stillbow.jpg",
+      "url": "https://playgama.ai/play/buhqmph3kwzkfi",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "sugar-siege",
+      "title": "Sugar Siege",
+      "description": "Cozy-creepy tower defense. Build defenses on the midnight picnic blanket and keep the ants away from the cake.",
+      "category": "Estratégia",
+      "tags": [
+        "strategy",
+        "grátis"
+      ],
+      "cover": "/covers/sugar-siege.jpg",
+      "url": "https://playgama.ai/play/gtlb72eibrcr54",
+      "embed": "",
+      "instructions": "Tap or click the build bar to place and upgrade defenses. Cover the lanes from the forest nests and survive the waves. Protect the cake.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "sway-slay",
+      "title": "Sway & Slay",
+      "description": "Sway & Slay is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mobile",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/sway-slay.jpg",
+      "url": "https://playgama.ai/play/d67lq5otadywuf",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "swell-slip",
+      "title": "Swell & Slip",
+      "description": "Swell & Slip is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mobil",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/swell-slip.jpg",
+      "url": "https://playgama.ai/play/f4h5gagbtfbhqk",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "swell-squeeze",
+      "title": "Swell & Squeeze",
+      "description": "Swell & Squeeze is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mo",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/swell-squeeze.jpg",
+      "url": "https://playgama.ai/play/fqws66kzezlh4k",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "tank-skate",
+      "title": "Tank Skate",
+      "description": "Three-lane endless runner. Grab upgrade gates to evolve your ride, dodge hazards and chain combos.",
+      "category": "Corrida",
+      "tags": [
+        "runner",
+        "grátis"
+      ],
+      "cover": "/covers/tank-skate.jpg",
+      "url": "https://playgama.ai/play/nlwnekgyb4vols",
+      "embed": "",
+      "instructions": "Switch lanes with A/D or Left/Right. Press Space or Enter to start, R to restart and M to mute. Survive the 60-second run.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "tether-snap",
+      "title": "TETHER SNAP",
+      "description": "TETHER SNAP is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mobile",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/tether-snap.jpg",
+      "url": "https://playgama.ai/play/rlcgtnq62ypksf",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "the-hidden-gift",
+      "title": "The Hidden Gift",
+      "description": "Christmas horror stealth. Search a dark house with a flashlight, find five clues and decide what to do with the gift.",
+      "category": "Terror",
+      "tags": [
+        "horror",
+        "grátis"
+      ],
+      "cover": "/covers/the-hidden-gift.jpg",
+      "url": "https://playgama.ai/play/lowkirlhsqmedd",
+      "embed": "",
+      "instructions": "Move with WASD or arrow keys, jump with Space, aim the flashlight with the mouse and press E to interact. Press M to mute. Survive until 06:00 or seal the gift.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "tilt-second",
+      "title": "TILT SECOND",
+      "description": "TILT SECOND is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mobile",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/tilt-second.jpg",
+      "url": "https://playgama.ai/play/yq5vlurseeu6kj",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "tollbell",
+      "title": "TOLLBELL",
+      "description": "TOLLBELL is a fast, pick-up-and-play action game built around fast reactions, hazards and score chasing. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mobile, and tracks your best r",
+      "category": "Ação",
+      "tags": [
+        "action",
+        "grátis"
+      ],
+      "cover": "/covers/tollbell.jpg",
+      "url": "https://playgama.ai/play/hninmlam3exenp",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "tollgate-tumble",
+      "title": "TOLLGATE TUMBLE",
+      "description": "TOLLGATE TUMBLE is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mo",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/tollgate-tumble.jpg",
+      "url": "https://playgama.ai/play/lciy5764mhrvbd",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "torchbound",
+      "title": "TORCHBOUND",
+      "description": "TORCHBOUND is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mobile,",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/torchbound.jpg",
+      "url": "https://playgama.ai/play/mxoo55zgdnbgzw",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "trellis-tug",
+      "title": "Trellis Tug",
+      "description": "Trellis Tug is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mobile",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/trellis-tug.jpg",
+      "url": "https://playgama.ai/play/g5ce2oq5wj3okr",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "trenchlight",
+      "title": "TRENCHLIGHT",
+      "description": "Top-down trench battle. Capture the enemy flag, recruit allies and hold the line under sniper fire.",
+      "category": "Ação",
+      "tags": [
+        "action",
+        "grátis"
+      ],
+      "cover": "/covers/trenchlight.jpg",
+      "url": "https://playgama.ai/play/oou2m5r5t6hmrb",
+      "embed": "",
+      "instructions": "Move with WASD or arrow keys. Press Space or Shift to rally. Press R to restart and Enter to continue. Push the enemy flag from 100 to 0.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "tumble-gate-rush",
+      "title": "Tumble Gate Rush",
+      "description": "Tumble Gate Rush is a fast, pick-up-and-play arcade game built around quick timing, smart positioning and one more try. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mobile, and tra",
+      "category": "Arcade",
+      "tags": [
+        "arcade",
+        "grátis"
+      ],
+      "cover": "/covers/tumble-gate-rush.jpg",
+      "url": "https://playgama.ai/play/c6eoo7t7pq5to4",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "tumble-spire",
+      "title": "Tumble Spire",
+      "description": "Tumble Spire is a fast, pick-up-and-play ragdoll game built around loose ragdoll physics, tumbling bodies and chaotic collisions. Each round drops you into a compact arena where quick timing, smart positioning and one more try keep you hooked. It runs right in the browser, works on desktop and mobil",
+      "category": "Ragdoll",
+      "tags": [
+        "ragdoll",
+        "grátis"
+      ],
+      "cover": "/covers/tumble-spire.jpg",
+      "url": "https://playgama.ai/play/bdo3rg7ruqnjmx",
+      "embed": "",
+      "instructions": "Use the on-screen controls, your keyboard or touch to move and act. Read the arena, time each move and avoid hazards while you chase a new high score. On desktop use WASD or the arrow keys plus Space, Enter and R; on mobile tap or use the on-screen buttons. Press P or Escape to pause.",
+      "date_added": "2026-12-29"
+    },
+    {
+      "slug": "umbra-edge",
+      "title": "UMBRA EDGE",
+      "description": "One-button precision arcade. Swing a blade through hanging targets in dark industrial sectors while dodging hazards.",
+      "category": "Arcade",
+      "tags": [
+        "arcade",
+        "grátis"
+      ],
+      "cover": "/covers/umbra-edge.jpg",
+      "url": "https://playgama.ai/play/zb5xk3rg2ksabv",
+      "embed": "",
+      "instructions": "Press Space, W, Up or Enter to act. Press R to retry and M to mute.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "umbra-swarm",
+      "title": "UMBRA SWARM",
+      "description": "Lead a swarm of ants through the night. Lay pheromone trails, guide workers to carcasses and carry the fragments home to the nest. Dodge predators, hatch specialists and upgrade your colony across the campaign nights.",
+      "category": "Estratégia",
+      "tags": [
+        "strategy",
+        "grátis"
+      ],
+      "cover": "/covers/umbra-swarm.jpg",
+      "url": "https://playgama.ai/play/p7yd3g7vsscspt",
+      "embed": "",
+      "instructions": "Guide your ants with the pointer to lay a trail. Deliver all fragments to the nest while dodging predators. Spend earned upgrades on quantity, speed and strength.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "void-pulse",
+      "title": "VOID PULSE",
+      "description": "VOID PULSE is a one-button tunnel flyer through the dark. Hold to climb, release to dive, and thread a narrowing abyss while sonar pulses reveal the walls around your probe. Collect, chain combos and push your best sector.",
+      "category": "Arcade",
+      "tags": [
+        "arcade",
+        "grátis"
+      ],
+      "cover": "/covers/void-pulse.jpg",
+      "url": "https://playgama.ai/play/kmmdrr7f2uf2xq",
+      "embed": "",
+      "instructions": "Hold Space, W, Up or click/tap to climb. Release to dive. The probe flies forward on its own, so steer early and smooth. Sonar pulses reveal the tunnel walls; use them to read the tight gaps. Touch a wall and the run ends. R restarts, and the best score and sector are saved.",
+      "date_added": "2026-12-23"
+    },
+    {
+      "slug": "voidcore",
+      "title": "VOIDCORE",
+      "description": "Pilot a modular ship through a hostile void. Fly, fire and snap salvaged modules onto your core hull, then use sonar to reveal what lurks in the dark. Build your ship as you fight scavenger drones and a colossal leviathan.",
+      "category": "Tiro",
+      "tags": [
+        "shooting",
+        "grátis"
+      ],
+      "cover": "/covers/voidcore.jpg",
+      "url": "https://playgama.ai/play/o3wy4jvvpdnt24",
+      "embed": "",
+      "instructions": "Fly with WASD or the arrow keys and fire from your core. Drag a loose module or press E to snap it to your ship. Press Space to send out a sonar pulse.",
+      "date_added": "2026-12-23"
     }
   ]
 }
