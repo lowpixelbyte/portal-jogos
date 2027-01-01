@@ -146,6 +146,8 @@ def foot(site, lang, prefix):
 <nav aria-label="Explore"><a href="{prefix}/new-games/">{u['new_games'].upper()}</a><a href="{prefix}/categories/">{u['categories'].upper()}</a><a href="{prefix}/random/">{u['random'].upper()}</a></nav>
 <p class="foot-copy">© {esc(site)} — {u['footer']}</p></footer>
 <script>
+document.addEventListener("mouseover",function(e){{var v=e.target.closest(".featured-media video");if(v&&window.matchMedia("(hover:hover)").matches){{v.play().catch(function(){{}})}}}});
+document.addEventListener("mouseout",function(e){{var v=e.target.closest(".featured-media video");if(v){{v.pause()}}}});
 document.addEventListener("click",function(e){{var f=e.target.closest(".game-facade");if(f&&!f.dataset.loaded){{f.dataset.loaded=1;var i=document.createElement("iframe");i.src=f.dataset.src;i.allow="autoplay; fullscreen; gamepad; clipboard-write";i.allowFullscreen=true;i.title=f.dataset.title;f.innerHTML="";f.appendChild(i);return}}var b=e.target.closest(".studio-banner.facade");if(b&&!b.dataset.loaded){{b.dataset.loaded=1;var v=document.createElement("video");v.src=b.dataset.video;v.poster=b.dataset.poster||"";v.autoplay=true;v.muted=true;v.loop=true;v.playsInline=true;v.controls=true;b.innerHTML="";b.appendChild(v);return}}if(e.target.closest("#game-fs")){{var w=document.querySelector(".frame-wrap"),f=w&&w.querySelector("iframe");if(!f&&w&&w.classList.contains("game-facade")){{w.click();f=w.querySelector("iframe")}}if(f&&f.requestFullscreen){{f.requestFullscreen()}}}}}});
 </script>
 </body></html>"""
@@ -213,8 +215,8 @@ def main():
     if OUT.exists(): shutil.rmtree(OUT)
     OUT.mkdir()
     shutil.copytree(ROOT / "assets", OUT / "assets")
-    if (ROOT / "covers").exists(): shutil.copytree(ROOT / "covers", OUT / "covers")
     if (ROOT / "covers_webp").exists(): shutil.copytree(ROOT / "covers_webp", OUT / "covers_webp")
+    elif (ROOT / "covers").exists(): shutil.copytree(ROOT / "covers", OUT / "covers")
     css_src = (ROOT / "assets" / "style.css").read_text(encoding="utf-8")
     css_min = re.sub(r"/\*.*?\*/", "", css_src, flags=re.S)
     css_min = re.sub(r"\s+", " ", css_min)
@@ -282,8 +284,10 @@ def main():
         if featured:
             fcards = []
             for f in featured:
-                media = (f'<div class="featured-media"><img loading="lazy" src="{esc(f.get("media") or f.get("cover"))}" alt="{esc(f["title"])}"></div>'
-                         if (f.get("media") or f.get("cover")) else "")
+                media = (f'<div class="featured-media"><video src="{esc(f["video"])}" poster="{esc(f.get("media") or f.get("cover"))}" muted loop playsinline preload="none"></video></div>'
+                         if f.get("video") else
+                         (f'<div class="featured-media"><img loading="lazy" decoding="async" src="{esc(f.get("media") or f.get("cover"))}" alt="{esc(f["title"])}"></div>'
+                          if (f.get("media") or f.get("cover")) else ""))
                 body_inner = f'<div class="featured-body"><h3>{esc(f["title"])}</h3><span class="status-badge">{esc(sl(f.get("status")))}</span><p class="featured-pitch">{esc(sl(f.get("pitch")))}</p><span class="featured-tags">{esc(sl(f.get("genre")))}</span></div>'
                 inner = media + body_inner
                 fcards.append(f'<a class="featured-card" href="{esc(f["url"])}" target="_blank" rel="noopener">{inner}</a>' if f.get("url") else f'<article class="featured-card">{inner}</article>')
@@ -377,8 +381,10 @@ chips.forEach(b=>b.onclick=()=>{{chips.forEach(x=>x.classList.remove('active'));
             soc_html = "".join(f'<a class="platform-btn" href="{esc(x["url"])}" target="_blank" rel="me noopener">{esc(x["name"])}</a>' for x in socials)
             fcards = []
             for f in featured:
-                media = (f'<div class="featured-media"><img loading="lazy" src="{esc(f.get("media") or f.get("cover"))}" alt="{esc(f["title"])}"></div>'
-                         if (f.get("media") or f.get("cover")) else "")
+                media = (f'<div class="featured-media"><video src="{esc(f["video"])}" poster="{esc(f.get("media") or f.get("cover"))}" muted loop playsinline preload="none"></video></div>'
+                         if f.get("video") else
+                         (f'<div class="featured-media"><img loading="lazy" decoding="async" src="{esc(f.get("media") or f.get("cover"))}" alt="{esc(f["title"])}"></div>'
+                          if (f.get("media") or f.get("cover")) else ""))
                 inner = media + f'<div class="featured-body"><h3>{esc(f["title"])}</h3><span class="status-badge">{esc(sl(f.get("status")))}</span><p class="featured-pitch">{esc(sl(f.get("pitch")))}</p><span class="featured-tags">{esc(sl(f.get("genre")))}</span></div>'
                 fcards.append(f'<a class="featured-card" href="{esc(f["url"])}" target="_blank" rel="noopener">{inner}</a>' if f.get("url") else f'<article class="featured-card">{inner}</article>')
             banner = (f'<div class="trailer-wrap"><video src="{esc(studio["banner"])}" poster="{esc(studio.get("bannerPoster",""))}" controls muted playsinline preload="none" loading="lazy"></video></div>'
