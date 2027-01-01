@@ -638,3 +638,257 @@ a.featured-card:focus-visible,
 .studio-banner.facade > img, .studio-banner.facade > video { width: 100%; height: 100%; object-fit: cover; display: block; }
 .studio-banner.facade .banner-play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 2; }
 .featured-media img, .gallery img, .card > img { decoding: async; }
+
+/* ---------- Arcade CMS adaptado: nav, breadcrumbs, tiles, meta, footer ---------- */
+/* Header */
+.topbar { justify-content: space-between; gap: .6rem 1.25rem; }
+.topnav { display: flex; gap: .5rem; flex-wrap: wrap; margin-left: auto; }
+.topbar .topnav a {
+  font-size: 1.2rem;
+  line-height: 1.2;
+  padding: .2rem .6rem;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: transform .1s steps(2), box-shadow .1s steps(2), background .1s steps(1), color .1s steps(1);
+}
+.topbar .topnav a:hover { transform: translate(-2px, -2px); box-shadow: 5px 5px 0 #000; }
+.topbar .topnav a:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 #000; }
+.topbar .topnav a:focus-visible { outline: 3px solid #000; outline-offset: 2px; }
+
+/* Breadcrumbs (separador "/" é nó de texto do HTML, herda a cor muted) */
+.breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .35rem .55rem;
+  margin: 1.3rem 0 0;
+  font-size: 1.25rem;
+  line-height: 1.3;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.breadcrumbs a {
+  color: var(--muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  padding: .05rem .25rem;
+}
+.breadcrumbs a:hover { background: #fff; color: #000; text-decoration: none; }
+.breadcrumbs span { color: #fff; padding: .05rem .25rem; }
+
+/* Categorias em tiles */
+.cat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: .8rem;
+}
+.cat-tile {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: .5rem;
+  min-width: 0;
+  border: 3px solid #fff;
+  outline: 2px solid #000;
+  background: #000;
+  color: #fff;
+  padding: .8rem .9rem;
+  box-shadow: 4px 4px 0 #2e2e2e;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-family: var(--display);
+  font-size: .8rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  transition: transform .1s steps(2), box-shadow .1s steps(2), background .1s steps(1), color .1s steps(1);
+}
+.cat-tile strong { font-weight: 400; }
+.cat-tile span {
+  flex: 0 0 auto;
+  background: #fff;
+  color: #000;
+  padding: .1rem .45rem;
+  font-family: var(--body);
+  font-size: 1.15rem;
+  line-height: 1.2;
+}
+.cat-tile:hover, .cat-tile:focus-visible {
+  background: #fff;
+  color: #000;
+  transform: translate(-2px, -2px);
+  box-shadow: 7px 7px 0 #2e2e2e;
+}
+.cat-tile:hover span, .cat-tile:focus-visible span { background: #000; color: #fff; }
+.cat-tile:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 #2e2e2e; }
+
+/* Home: destaques (picks) + card grande */
+.picks {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+.picks .card { min-width: 0; }
+.card h3 { overflow-wrap: anywhere; }
+.card-big > img { aspect-ratio: 16 / 9; }
+.card-big h3 {
+  font-family: var(--display);
+  font-size: clamp(.9rem, 3vw, 1.15rem);
+  line-height: 1.55;
+}
+.card-big .cat { box-shadow: 3px 3px 0 #4d4d4d; }
+@media (min-width: 640px) {
+  .picks { grid-template-columns: repeat(2, 1fr); }
+  .card-big { grid-column: 1 / -1; }
+}
+@media (min-width: 900px) {
+  .card-big { flex-direction: row; }
+  .card-big > img {
+    flex: 0 0 55%;
+    width: 55%;
+    height: auto;
+    aspect-ratio: auto;
+    border-bottom: 0;
+    border-right: 3px solid #fff;
+  }
+  .card-big .card-body {
+    flex: 1;
+    align-content: center;
+    min-width: 0;
+  }
+}
+
+/* Página do jogo: metadados + toolbar */
+.game-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+  margin: 1rem 0;
+}
+.meta-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  border: 2px solid #fff;
+  padding: .3rem .65rem .4rem;
+  font-size: 1.2rem;
+  line-height: 1.2;
+  text-transform: uppercase;
+  color: var(--muted);
+  background: #000;
+  text-decoration: none;
+  transition: background .1s steps(1), color .1s steps(1);
+}
+a.meta-chip:hover, a.meta-chip:focus-visible { background: #fff; color: #000; }
+.game-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .8rem;
+  align-items: center;
+  margin: 0 0 1.2rem;
+}
+.tool-btn {
+  font-family: var(--display);
+  font-size: .75rem;
+  line-height: 1.5;
+  text-transform: uppercase;
+  background: #000;
+  color: #fff;
+  border: 3px solid #fff;
+  padding: .7rem 1rem;
+  cursor: pointer;
+  box-shadow: 4px 4px 0 #2e2e2e;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  transition: transform .1s steps(2), box-shadow .1s steps(2), background .1s steps(1), color .1s steps(1);
+}
+.tool-btn:hover, .tool-btn:focus-visible {
+  background: #fff;
+  color: #000;
+  transform: translate(-2px, -2px);
+  box-shadow: 7px 7px 0 #2e2e2e;
+}
+.tool-btn:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 #2e2e2e; }
+
+/* Footer em colunas */
+.site-footer {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.2rem;
+  align-items: start;
+  text-align: left;
+}
+.foot-brand {
+  display: grid;
+  gap: .55rem;
+  justify-items: start;
+  min-width: 0;
+}
+.site-footer .logo { color: #fff; }
+.foot-brand p {
+  margin: 0;
+  max-width: 22rem;
+  font-size: 1.3rem;
+  line-height: 1.35;
+  color: var(--muted);
+}
+.site-footer nav {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  align-items: flex-start;
+}
+.site-footer nav a {
+  font-size: 1.25rem;
+  line-height: 1.2;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: .15rem .35rem .25rem;
+}
+.foot-copy {
+  grid-column: 1 / -1;
+  margin: 0;
+  border-top: 2px solid #2e2e2e;
+  padding-top: 1rem;
+  color: var(--muted);
+  font-size: 1.1rem;
+  line-height: 1.3;
+}
+@media (min-width: 768px) {
+  .site-footer { grid-template-columns: 1.4fr 1fr 1fr; }
+}
+
+/* Polimento anti-"cru" (P&B, sem animação pesada) */
+.hero {
+  background-image:
+    radial-gradient(ellipse 70% 90% at 50% 0%, rgba(255, 255, 255, .09), transparent 65%),
+    repeating-linear-gradient(45deg, rgba(255, 255, 255, .03) 0 8px, transparent 8px 16px);
+}
+.hero h1 { text-shadow: 4px 4px 0 #2e2e2e; }
+.section-title::before { content: "▶ "; color: #fff; }
+.section-title::after {
+  content: "";
+  display: block;
+  height: 6px;
+  margin-top: .7rem;
+  opacity: .5;
+  background-image: conic-gradient(#fff 25%, #000 0 50%, #fff 0 75%, #000 0);
+  background-size: 16px 6px;
+}
+.game-head {
+  border-bottom: 3px dashed #fff;
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+}
+.cat { box-shadow: 3px 3px 0 #4d4d4d; }
+.card:hover, .card:focus-visible { box-shadow: 10px 10px 0 #fff; }
+.play-btn:active { transform: translate(5px, 5px); box-shadow: 0 0 0 #4d4d4d; }
+
+@media (prefers-reduced-motion: reduce) {
+  .cat-tile, .tool-btn, .topnav a, .meta-chip { transition-duration: .01ms !important; }
+  .cat-tile:hover, .cat-tile:active,
+  .tool-btn:hover, .tool-btn:active,
+  .topbar .topnav a:hover, .topbar .topnav a:active,
+  .card-big:hover > img { transform: none; }
+}

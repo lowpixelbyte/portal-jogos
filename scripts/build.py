@@ -40,7 +40,7 @@ UI = {
   "similar": "Similar games", "howto": "How to play", "categories": "Categories",
   "latest": "Latest releases", "popular": "Most played", "empty": "No games found.",
   "free_online": "Free Online Games", "new_games": "New games", "games_in": "Games in",
-  "about": "About", "privacy": "Privacy Policy", "terms": "Terms of Use", "contact": "Contact",
+  "about": "About", "privacy": "Privacy Policy", "terms": "Terms of Use", "contact": "Contact", "home": "Home", "free": "Free to play",
   "random": "Random game", "footer": "free browser games."},
  "es": {"desc": "Juega gratis en tu navegador: acción, puzzles, terror y aventura, sin descargas.",
   "search": "Buscar juegos...", "all": "Todos", "play": "▶ Jugar", "play_now": "▶ Jugar ahora", "play_online_free": "Jugar gratis online", "all_games": "Todos los juegos", "studio": "Estudio", "studio_games": "Juegos de LowPixelByte",
@@ -48,7 +48,7 @@ UI = {
   "similar": "Juegos similares", "howto": "Cómo jugar", "categories": "Categorías",
   "latest": "Últimos lanzamientos", "popular": "Más jugados", "empty": "No se encontraron juegos.",
   "free_online": "Juegos Gratis Online", "new_games": "Juegos nuevos", "games_in": "Juegos de",
-  "about": "Acerca de", "privacy": "Privacidad", "terms": "Términos de uso", "contact": "Contacto",
+  "about": "Acerca de", "privacy": "Privacidad", "terms": "Términos de uso", "contact": "Contacto", "home": "Inicio", "free": "Gratis",
   "random": "Juego aleatorio", "footer": "juegos gratis en el navegador."},
  "pt": {"desc": "Jogue grátis no navegador: ação, puzzle, terror e aventura, sem baixar nada.",
   "search": "Buscar jogo...", "all": "Todos", "play": "▶ Jogar", "play_now": "▶ Jogar agora", "play_online_free": "Jogar grátis online", "all_games": "Todos os jogos", "studio": "Estúdio", "studio_games": "Jogos da LowPixelByte",
@@ -56,7 +56,7 @@ UI = {
   "similar": "Jogos parecidos", "howto": "Como jogar", "categories": "Categorias",
   "latest": "Lançamentos", "popular": "Mais jogados", "empty": "Nenhum jogo encontrado.",
   "free_online": "Jogos Grátis Online", "new_games": "Novos jogos", "games_in": "Jogos de",
-  "about": "Sobre", "privacy": "Privacidade", "terms": "Termos de uso", "contact": "Contato",
+  "about": "Sobre", "privacy": "Privacidade", "terms": "Termos de uso", "contact": "Contato", "home": "Início", "free": "Grátis",
   "random": "Jogo aleatório", "footer": "jogos grátis no navegador."},
  "de": {"desc": "Spiele kostenlos im Browser: Action, Puzzle, Horror und Abenteuer, ohne Downloads.",
   "search": "Spiele suchen...", "all": "Alle", "play": "▶ Spielen", "play_now": "▶ Jetzt spielen", "play_online_free": "Kostenlos online spielen", "all_games": "Alle Spiele", "studio": "Studio", "studio_games": "Spiele von LowPixelByte",
@@ -64,7 +64,7 @@ UI = {
   "similar": "Ähnliche Spiele", "howto": "So spielst du", "categories": "Kategorien",
   "latest": "Neueste Spiele", "popular": "Beliebteste Spiele", "empty": "Keine Spiele gefunden.",
   "free_online": "Kostenlose Online-Spiele", "new_games": "Neue Spiele", "games_in": "Spiele in",
-  "about": "Über uns", "privacy": "Datenschutz", "terms": "Nutzungsbedingungen", "contact": "Kontakt",
+  "about": "Über uns", "privacy": "Datenschutz", "terms": "Nutzungsbedingungen", "contact": "Kontakt", "home": "Start", "free": "Kostenlos",
   "random": "Zufälliges Spiel", "footer": "kostenlose Browserspiele."},
 }
 CAT_DESC = {
@@ -135,15 +135,18 @@ def head(title, site, desc, url, lang, prefix, path, jsonld="", image="", robots
 <meta name="twitter:description" content="{esc(desc)}">
 {ld}
 </head><body>
-<header class="topbar"><a class="logo" href="{prefix}/">▶ {esc(site)}_</a></header>
+<header class="topbar"><a class="logo" href="{prefix}/">▶ {esc(site)}_</a>
+<nav class="topnav" aria-label="Main"><a href="{prefix}/new-games/">{UI[lang]['new_games'].upper()}</a> <a href="{prefix}/categories/">{UI[lang]['categories'].upper()}</a> <a href="{prefix}/studio/">{UI[lang]['studio'].upper()}</a></nav></header>
 """
 
 def foot(site, lang, prefix):
     u = UI[lang]
-    return f"""<footer class="site-footer"><p>{esc(site)} — {u['footer']}</p>
-<nav><a href="{prefix}/studio/">{u['studio'].upper()}</a> · <a href="{prefix}/about/">{u['about'].upper()}</a> · <a href="{prefix}/privacy/">{u['privacy'].upper()}</a> · <a href="{prefix}/terms/">{u['terms'].upper()}</a> · <a href="{prefix}/contact/">{u['contact'].upper()}</a> · <a href="{prefix}/new-games/">{u['new_games'].upper()}</a> · <a href="{prefix}/random/">{u['random'].upper()}</a></nav></footer>
+    return f"""<footer class="site-footer"><div class="foot-brand"><a class="logo" href="{prefix}/">▶ {esc(site)}_</a><p>{esc(site)} — {u['footer']}</p></div>
+<nav aria-label="Site"><a href="{prefix}/studio/">{u['studio'].upper()}</a><a href="{prefix}/about/">{u['about'].upper()}</a><a href="{prefix}/privacy/">{u['privacy'].upper()}</a><a href="{prefix}/terms/">{u['terms'].upper()}</a><a href="{prefix}/contact/">{u['contact'].upper()}</a></nav>
+<nav aria-label="Explore"><a href="{prefix}/new-games/">{u['new_games'].upper()}</a><a href="{prefix}/categories/">{u['categories'].upper()}</a><a href="{prefix}/random/">{u['random'].upper()}</a></nav>
+<p class="foot-copy">© {esc(site)} — {u['footer']}</p></footer>
 <script>
-document.addEventListener("click",function(e){{var f=e.target.closest(".game-facade");if(f&&!f.dataset.loaded){{f.dataset.loaded=1;var i=document.createElement("iframe");i.src=f.dataset.src;i.allow="autoplay; fullscreen; gamepad; clipboard-write";i.allowFullscreen=true;i.title=f.dataset.title;f.innerHTML="";f.appendChild(i);return}}var b=e.target.closest(".studio-banner.facade");if(b&&!b.dataset.loaded){{b.dataset.loaded=1;var v=document.createElement("video");v.src=b.dataset.video;v.poster=b.dataset.poster||"";v.autoplay=true;v.muted=true;v.loop=true;v.playsInline=true;v.controls=true;b.innerHTML="";b.appendChild(v)}}}});
+document.addEventListener("click",function(e){{var f=e.target.closest(".game-facade");if(f&&!f.dataset.loaded){{f.dataset.loaded=1;var i=document.createElement("iframe");i.src=f.dataset.src;i.allow="autoplay; fullscreen; gamepad; clipboard-write";i.allowFullscreen=true;i.title=f.dataset.title;f.innerHTML="";f.appendChild(i);return}}var b=e.target.closest(".studio-banner.facade");if(b&&!b.dataset.loaded){{b.dataset.loaded=1;var v=document.createElement("video");v.src=b.dataset.video;v.poster=b.dataset.poster||"";v.autoplay=true;v.muted=true;v.loop=true;v.playsInline=true;v.controls=true;b.innerHTML="";b.appendChild(v);return}}if(e.target.closest("#game-fs")){{var w=document.querySelector(".frame-wrap"),f=w&&w.querySelector("iframe");if(!f&&w&&w.classList.contains("game-facade")){{w.click();f=w.querySelector("iframe")}}if(f&&f.requestFullscreen){{f.requestFullscreen()}}}}}});
 </script>
 </body></html>"""
 
@@ -163,10 +166,11 @@ def breadcrumb(items):
                           for i, (n, u) in enumerate(items)],
     }
 
-def card(g, lang, prefix, eager=False, tag="h3"):
+def card(g, lang, prefix, eager=False, tag="h3", big=False):
     load = 'loading="eager" fetchpriority="high"' if eager == 2 else ('loading="eager"' if eager else 'loading="lazy"')
     cover = f'<img {load} src="{esc(g["cover"])}" alt="{esc(g["title"])}" width="384" height="216">' if g.get("cover") else ""
-    return (f'<a class="card" href="{prefix}/game/{g["slug"]}/" data-title="{esc(g["title"].lower())}" data-cat="{esc(cat_label(g["category"], lang).lower())}" data-tags="{esc(" ".join(g.get("tags") or []).lower())}">'
+    cls = "card card-big" if big else "card"
+    return (f'<a class="{cls}" href="{prefix}/game/{g["slug"]}/" data-title="{esc(g["title"].lower())}" data-cat="{esc(cat_label(g["category"], lang).lower())}" data-tags="{esc(" ".join(g.get("tags") or []).lower())}">'
             f'{cover}<span class="play">{UI[lang]["play"]}</span><div class="card-body"><{tag}>{esc(g["title"])}</{tag}>'
             f'<span class="cat">{esc(cat_label(g["category"], lang))}</span></div></a>')
 
@@ -257,11 +261,12 @@ def main():
             top = "".join(card(g, lang, prefix) for g in sorted(games, key=lambda x: -x["views"])[:8])
             extra += f'<h2 class="section-title">{u["popular"]}</h2><section class="grid">{top}</section>'
         if any(g["date_added"] for g in games):
-            rec = "".join(card(g, lang, prefix) for g in sorted(games, key=lambda x: x["date_added"], reverse=True)[:8])
-            extra += f'<h2 class="section-title">{u["latest"]}</h2><section class="grid">{rec}</section>'
+            lg = sorted(games, key=lambda x: x["date_added"], reverse=True)[:4]
+            rec = "".join(card(g, lang, prefix, eager=(2 if i == 0 else 0), big=(i == 0)) for i, g in enumerate(lg))
+            extra += f'<h2 class="section-title">{u["latest"]}</h2><section class="picks">{rec}</section>'
         if cats:
-            links = "".join(f'<a class="chip" href="{prefix}/category/{slugify(c)}/">{esc(cat_label(c, lang))} ({sum(1 for g in games if g["category"]==c)})</a>' for c in cats)
-            extra += f'<h2 class="section-title">{u["categories"]}</h2><nav class="filters">{links}</nav>'
+            tiles = "".join(f'<a class="cat-tile" href="{prefix}/category/{slugify(c)}/"><strong>{esc(cat_label(c, lang))}</strong><span>{sum(1 for g in games if g["category"]==c)}</span></a>' for c in cats)
+            extra += f'<h2 class="section-title">{u["categories"]}</h2><nav class="cat-grid">{tiles}</nav>'
 
         studio_sec = ""
         if studio:
@@ -326,8 +331,11 @@ chips.forEach(b=>b.onclick=()=>{{chips.forEach(x=>x.classList.remove('active'));
             ins = loc(g, "instructions", lang)
             how = f'<section class="howto"><h2>{u["howto"]}</h2><p>{esc(ins)}</p></section>' if ins else ""
             mob = f'<p class="mobile">📱 {esc(g["mobile"])}</p>' if g["mobile"] else ""
-            b = f"""<main class="wrap"><section class="game-head"><h1>{esc(g['title'])}</h1>
+            bc_html = f'<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{prefix}/">{u["home"]}</a> / <a href="{prefix}/category/{slugify(g["category"])}/">{esc(cat_label(g["category"], lang))}</a> / <span>{esc(g["title"])}</span></nav>'
+            b = f"""<main class="wrap">{bc_html}<section class="game-head"><h1>{esc(g['title'])}</h1>
 <p class="desc">{esc(loc(g, "description", lang))}{on_pg}</p><span class="cat">{esc(cat_label(g["category"], lang))}</span>{mob}</section>
+<section class="game-meta"><a class="meta-chip" href="{prefix}/category/{slugify(g["category"])}/">{esc(cat_label(g["category"], lang))}</a><span class="meta-chip">{esc(u["free"])}</span><a class="meta-chip" href="{prefix}/studio/">{esc(site["title"])}</a></section>
+<div class="game-toolbar">{f'<button type="button" class="tool-btn" id="game-fs">⛶ {esc(u["play_now"].replace("▶ ", ""))} / Fullscreen</button>' if embed_src else ""}<a class="tool-btn" href="{prefix}/studio/">← {esc(site["title"])}</a></div>
 {play}{how}{devref}<h2>{u['similar']}</h2><section class="related grid">{rel}</section></main>"""
             pg_url = f"{prefix}/game/{g['slug']}/"
             game_ld = {"@type": ["VideoGame", "WebApplication"], "@id": url_for(base, pg_url) + "#game",
@@ -349,7 +357,8 @@ chips.forEach(b=>b.onclick=()=>{{chips.forEach(x=>x.classList.remove('active'));
             cg = [g for g in games if g["category"] == c]
             grid = "".join(card(g, lang, prefix, eager=1 if i < 4 else 0, tag="h2") for i, g in enumerate(cg))
             cdesc = CAT_DESC[lang].format(cat=cat_label(c, lang), n=len(cg))
-            b = f'<main class="wrap"><section class="game-head"><h1>{u["games_in"]} {esc(cat_label(c, lang))}</h1><p class="desc">{esc(cdesc)}</p></section><section class="grid">{grid}</section></main>'
+            bc_c = f'<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{prefix}/">{u["home"]}</a> / <span>{esc(cat_label(c, lang))}</span></nav>'
+            b = f'<main class="wrap">{bc_c}<section class="game-head"><h1>{u["games_in"]} {esc(cat_label(c, lang))}</h1><p class="desc">{esc(cdesc)}</p></section><section class="grid">{grid}</section></main>'
             cpath = f"/category/{slugify(c)}/"
             c_ld = {"@context": "https://schema.org", "@type": "CollectionPage",
                 "name": f'{u["games_in"]} {cat_label(c, lang)}', "description": cdesc,
@@ -359,6 +368,10 @@ chips.forEach(b=>b.onclick=()=>{{chips.forEach(x=>x.classList.remove('active'));
                     {"@type": "ListItem", "position": i + 1, "name": g["title"],
                      "url": url_for(base, ("" if lang == "en" else "/" + lang) + f"/game/{g['slug']}/")} for i, g in enumerate(cg)]}}
             emit(f"category/{slugify(c)}/index.html", f'{u["games_in"]} {cat_label(c, lang)}', cdesc, b, ldjson(c_ld))
+
+        tiles = "".join(f'<a class="cat-tile" href="{prefix}/category/{slugify(c)}/"><strong>{esc(cat_label(c, lang))}</strong><span>{sum(1 for g in games if g["category"]==c)}</span></a>' for c in cats)
+        cb = f'<main class="wrap"><nav class="breadcrumbs"><a href="{prefix}/">{u["home"]}</a> / <span>{u["categories"]}</span></nav><section class="game-head"><h1>{u["categories"]}</h1></section><nav class="cat-grid">{tiles}</nav></main>'
+        emit("categories/index.html", u["categories"], CAT_DESC[lang].format(cat="", n=len(games)).replace("  ", " "), cb)
 
         if studio:
             soc_html = "".join(f'<a class="platform-btn" href="{esc(x["url"])}" target="_blank" rel="me noopener">{esc(x["name"])}</a>' for x in socials)
