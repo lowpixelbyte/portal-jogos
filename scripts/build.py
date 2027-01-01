@@ -165,7 +165,7 @@ def breadcrumb(items):
 
 def card(g, lang, prefix, eager=False, tag="h3"):
     load = 'loading="eager" fetchpriority="high"' if eager == 2 else ('loading="eager"' if eager else 'loading="lazy"')
-    cover = f'<img {load} src="{esc(g["cover"])}" alt="{esc(g["title"])}" width="384" height="384">' if g.get("cover") else ""
+    cover = f'<img {load} src="{esc(g["cover"])}" alt="{esc(g["title"])}" width="384" height="216">' if g.get("cover") else ""
     return (f'<a class="card" href="{prefix}/game/{g["slug"]}/" data-title="{esc(g["title"].lower())}" data-cat="{esc(cat_label(g["category"], lang).lower())}" data-tags="{esc(" ".join(g.get("tags") or []).lower())}">'
             f'{cover}<span class="play">{UI[lang]["play"]}</span><div class="card-body"><{tag}>{esc(g["title"])}</{tag}>'
             f'<span class="cat">{esc(cat_label(g["category"], lang))}</span></div></a>')

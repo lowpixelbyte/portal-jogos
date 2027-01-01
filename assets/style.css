@@ -189,7 +189,7 @@ input#q:focus { outline: 3px solid #fff; outline-offset: 4px; box-shadow: 5px 5p
 }
 .card > img {
   width: 100%;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 9;
   object-fit: cover;
   image-rendering: pixelated;
   border-bottom: 3px solid #fff;
