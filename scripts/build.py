@@ -94,7 +94,7 @@ def head(title, site, desc, url, lang, prefix, path):
 def foot(site, lang, prefix):
     u = UI[lang]
     return f"""<footer class="site-footer"><p>{esc(site)} — {u['footer']}</p>
-<nav><a href="{prefix}/sobre/">{u['about'].upper()}</a> · <a href="{prefix}/privacidade/">{u['privacy'].upper()}</a> · <a href="{prefix}/termos/">{u['terms'].upper()}</a> · <a href="{prefix}/contato/">{u['contact'].upper()}</a> · <a href="{prefix}/novos/">{u['new_games'].upper()}</a> · <a href="{prefix}/random/">{u['random'].upper()}</a></nav></footer>
+<nav><a href="{prefix}/about/">{u['about'].upper()}</a> · <a href="{prefix}/privacy/">{u['privacy'].upper()}</a> · <a href="{prefix}/terms/">{u['terms'].upper()}</a> · <a href="{prefix}/contact/">{u['contact'].upper()}</a> · <a href="{prefix}/new-games/">{u['new_games'].upper()}</a> · <a href="{prefix}/random/">{u['random'].upper()}</a></nav></footer>
 </body></html>"""
 
 def page(title, site, desc, url, lang, prefix, path, body):
@@ -102,24 +102,24 @@ def page(title, site, desc, url, lang, prefix, path, body):
 
 def card(g, lang, prefix):
     cover = f'<img loading="lazy" src="{esc(g["cover"])}" alt="{esc(g["title"])}">' if g.get("cover") else ""
-    return (f'<a class="card" href="{prefix}/jogo/{g["slug"]}/" data-title="{esc(g["title"].lower())}" data-cat="{esc(cat_label(g["category"], lang).lower())}" data-tags="{esc(" ".join(g.get("tags") or []).lower())}">'
+    return (f'<a class="card" href="{prefix}/game/{g["slug"]}/" data-title="{esc(g["title"].lower())}" data-cat="{esc(cat_label(g["category"], lang).lower())}" data-tags="{esc(" ".join(g.get("tags") or []).lower())}">'
             f'{cover}<span class="play">{UI[lang]["play"]}</span><div class="card-body"><h3>{esc(g["title"])}</h3>'
             f'<span class="cat">{esc(cat_label(g["category"], lang))}</span></div></a>')
 
 STATIC = {
- "sobre":     {"en": ("About", "LowPixelByte is a Brazilian web game studio. This portal gathers free browser games, no downloads needed."),
+ "about":     {"en": ("About", "LowPixelByte is a Brazilian web game studio. This portal gathers free browser games, no downloads needed."),
                "es": ("Acerca de", "LowPixelByte es un estudio brasileño de juegos web. Este portal reúne juegos gratis para el navegador, sin descargas."),
                "pt": ("Sobre", "A LowPixelByte é um estúdio brasileiro de jogos web. Este portal reúne jogos grátis para jogar no navegador, sem baixar nada."),
                "de": ("Über uns", "LowPixelByte ist ein brasilianisches Webspiele-Studio. Dieses Portal sammelt kostenlose Browserspiele, ohne Downloads.")},
- "privacidade": {"en": ("Privacy Policy", "This site does not collect accounts or passwords. Visit statistics may be collected by analytics/ads tools (e.g. Google). You can block cookies in your browser."),
+ "privacy": {"en": ("Privacy Policy", "This site does not collect accounts or passwords. Visit statistics may be collected by analytics/ads tools (e.g. Google). You can block cookies in your browser."),
                "es": ("Política de privacidad", "Este sitio no recoge cuentas ni contraseñas. Las estadísticas pueden ser recopiladas por herramientas de análisis y anuncios (p. ej. Google). Puedes bloquear las cookies en tu navegador."),
                "pt": ("Política de Privacidade", "Este site não coleta contas nem senhas. Estatísticas de visita podem ser coletadas por ferramentas de análise e anúncios (ex.: Google). Você pode bloquear cookies no navegador."),
                "de": ("Datenschutzbestimmungen", "Diese Website erhebt keine Konten oder Passwörter. Besuchsstatistiken können von Analyse-/Werbungstools (z. B. Google) erfasst werden. Sie können Cookies in Ihrem Browser blockieren.")},
- "termos":    {"en": ("Terms of Use", "Games belong to their respective authors/platforms. This portal is free for personal entertainment. External links are the responsibility of the destination sites."),
+ "terms":    {"en": ("Terms of Use", "Games belong to their respective authors/platforms. This portal is free for personal entertainment. External links are the responsibility of the destination sites."),
                "es": ("Términos de uso", "Los juegos pertenecen a sus respectivos autores/plataformas. Este portal es gratuito para entretenimiento personal. Los enlaces externos son responsabilidad de los sitios destino."),
                "pt": ("Termos de Uso", "Jogos pertencem aos seus respectivos autores/plataformas. O uso deste portal é gratuito para entretenimento pessoal. Links externos são de responsabilidade dos sites destino."),
                "de": ("Nutzungsbedingungen", "Die Spiele gehören ihren jeweiligen Autoren/Plattformen. Dieses Portal ist kostenlos zur persönlichen Unterhaltung. Externe Links liegen in der Verantwortung der Zielseiten.")},
- "contato":   {"en": ("Contact", "Contact LowPixelByte on GitHub: https://github.com/lowpixelbyte"),
+ "contact":   {"en": ("Contact", "Contact LowPixelByte on GitHub: https://github.com/lowpixelbyte"),
                "es": ("Contacto", "Contacta a LowPixelByte en GitHub: https://github.com/lowpixelbyte"),
                "pt": ("Contato", "Fale com a LowPixelByte pelo GitHub: https://github.com/lowpixelbyte"),
                "de": ("Kontakt", "Kontaktieren Sie LowPixelByte auf GitHub: https://github.com/lowpixelbyte")},
@@ -165,7 +165,7 @@ def main():
             rec = "".join(card(g, lang, prefix) for g in sorted(games, key=lambda x: x["date_added"], reverse=True)[:8])
             extra += f'<h2 class="section-title">{u["latest"]}</h2><section class="grid">{rec}</section>'
         if cats:
-            links = "".join(f'<a class="chip" href="{prefix}/categoria/{slugify(c)}/">{esc(cat_label(c, lang))} ({sum(1 for g in games if g["category"]==c)})</a>' for c in cats)
+            links = "".join(f'<a class="chip" href="{prefix}/category/{slugify(c)}/">{esc(cat_label(c, lang))} ({sum(1 for g in games if g["category"]==c)})</a>' for c in cats)
             extra += f'<h2 class="section-title">{u["categories"]}</h2><nav class="filters">{links}</nav>'
 
         body = f"""<main class="wrap">
@@ -200,12 +200,12 @@ chips.forEach(b=>b.onclick=()=>{{chips.forEach(x=>x.classList.remove('active'));
             b = f"""<main class="wrap"><section class="game-head"><h1>{esc(g['title'])}</h1>
 <p class="desc">{esc(loc(g, "description", lang))}{on_pg}</p><span class="cat">{esc(cat_label(g["category"], lang))}</span>{mob}</section>
 {play}{how}{devref}<h2>{u['similar']}</h2><section class="related grid">{rel}</section></main>"""
-            emit(f"jogo/{g['slug']}/index.html", g["title"], loc(g, "description", lang), b)
+            emit(f"game/{g['slug']}/index.html", g["title"], loc(g, "description", lang), b)
 
         for c in cats:
             grid = "".join(card(g, lang, prefix) for g in games if g["category"] == c)
             b = f'<main class="wrap"><section class="game-head"><h1>{u["games_in"]} {esc(cat_label(c, lang))}</h1></section><section class="grid">{grid}</section></main>'
-            emit(f"categoria/{slugify(c)}/index.html", f'{u["games_in"]} {cat_label(c, lang)}', f'{u["games_in"]} {cat_label(c, lang)} - {site["title"]}', b)
+            emit(f"category/{slugify(c)}/index.html", f'{u["games_in"]} {cat_label(c, lang)}', f'{u["games_in"]} {cat_label(c, lang)} - {site["title"]}', b)
 
         for slug, texts in STATIC.items():
             t, txt = texts[lang]
@@ -213,10 +213,18 @@ chips.forEach(b=>b.onclick=()=>{{chips.forEach(x=>x.classList.remove('active'));
             emit(f"{slug}/index.html", t, txt, b)
 
         grid = "".join(card(g, lang, prefix) for g in sorted(games, key=lambda x: x["date_added"], reverse=True)[:24])
-        emit("novos/index.html", u["new_games"], u["new_games"], f'<main class="wrap"><section class="game-head"><h1>{u["new_games"]}</h1></section><section class="grid">{grid}</section></main>')
+        emit("new-games/index.html", u["new_games"], u["new_games"], f'<main class="wrap"><section class="game-head"><h1>{u["new_games"]}</h1></section><section class="grid">{grid}</section></main>')
 
-        links = ",".join(f'"{prefix}/jogo/{g["slug"]}/"' for g in games)
+        links = ",".join(f'"{prefix}/game/{g["slug"]}/"' for g in games)
         emit("random/index.html", u["random"], u["random"], f'<main class="wrap"><section class="game-head"><h1>{u["random"]}</h1><script>location.replace([{links}][Math.floor(Math.random()*{len(games)})])</script></section></main>')
+
+    red = []
+    for lang in LANGS:
+        pre = "" if lang == "en" else f"/{lang}"
+        for old, new in (("jogo","game"),("categoria","category"),("novos","new-games"),("sobre","about"),("privacidade","privacy"),("termos","terms"),("contato","contact")):
+            red.append(f"{pre}/{old}/* {pre}/{new}/:splat 301")
+            red.append(f"{pre}/{old} {pre}/{new}/ 301")
+    (OUT / "_redirects").write_text("\n".join(red) + "\n", encoding="utf-8")
 
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
         + "".join(f"<url><loc>{esc(u)}</loc></url>" for u in urls) + "</urlset>", encoding="utf-8")
