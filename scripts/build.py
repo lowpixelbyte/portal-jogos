@@ -3,7 +3,7 @@
 Deploy: Cloudflare Pages runs `python3 scripts/build.py`, output `dist`.
 AI: edit games.json, commit, push -> Pages auto-deploys.
 """
-import html, json, re, shutil, unicodedata
+import html, json, re, shutil, unicodedata, hashlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -89,6 +89,7 @@ LANGS = ["en", "es", "pt", "de"]
 DEV_REFERRAL = "https://developer.playgama.com/r/99ACF83C267A5B40"
 PG_CLID = "p_22c10274-fa14-471f-9ddd-0d652f31668a"  # Playgama partner id (widgets profile) - revenue attribution
 base_url = "https://lowpixelbyte.pages.dev"
+STYLE_HREF = "/assets/style.min.css"
 
 def loc(g, base_key, lang):
     if lang == "en": return g.get(base_key, "")
@@ -123,7 +124,7 @@ def head(title, site, desc, url, lang, prefix, path, jsonld="", image="", robots
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/PressStart2P.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/VT323.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.min.css">
+<link rel="stylesheet" href="{STYLE_HREF}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{esc(site)}">
 <meta property="og:title" content="{esc(title)} | {esc(site)}">
@@ -225,6 +226,8 @@ def main():
     css_min = re.sub(r"\s+", " ", css_min)
     css_min = re.sub(r"\s*([{};:,>])\s*", r"\1", css_min).strip()
     (OUT / "assets" / "style.min.css").write_text(css_min, encoding="utf-8")
+    global STYLE_HREF
+    STYLE_HREF = "/assets/style.min.css?v=" + hashlib.md5(css_min.encode()).hexdigest()[:8]
     if (ROOT / "assets" / "favicon.ico").exists():
         shutil.copyfile(ROOT / "assets" / "favicon.ico", OUT / "favicon.ico")
     (OUT / "site.webmanifest").write_text(json.dumps({
@@ -237,7 +240,7 @@ def main():
         ensure_ascii=False), encoding="utf-8")
     (OUT / "_headers").write_text(
         "/assets/fonts/*\n  Cache-Control: public, max-age=31536000, immutable\n"
-        "/assets/style.min.css\n  Cache-Control: public, max-age=86400\n"
+        "/assets/style.min.css*\n  Cache-Control: public, max-age=86400\n"
         "/covers/*\n  Cache-Control: public, max-age=604800\n"
         "/covers_webp/*\n  Cache-Control: public, max-age=604800\n"
         "/assets/showcase/*\n  Cache-Control: public, max-age=604800\n"
