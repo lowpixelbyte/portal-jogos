@@ -28,7 +28,8 @@ HEAD = """<!doctype html>
 <header class="topbar"><a class="logo" href="/">{site}</a></header>
 """
 
-FOOT = """<footer class="site-footer"><p>{site} — jogos grátis no navegador.</p></footer>
+FOOT = """<footer class="site-footer"><p>{site} — jogos grátis no navegador.</p>
+<nav><a href="/sobre/">SOBRE</a> · <a href="/privacidade/">PRIVACIDADE</a> · <a href="/termos/">TERMOS</a> · <a href="/contato/">CONTATO</a> · <a href="/novos/">NOVOS JOGOS</a> · <a href="/random/">JOGO ALEATÓRIO</a></nav></footer>
 </body></html>
 """
 
@@ -109,6 +110,31 @@ chips.forEach(b=>b.onclick=()=>{{chips.forEach(x=>x.classList.remove('active'));
         url = f'{base}/categoria/{slugify(c)}/'
         (d / "index.html").write_text(page(f"Jogos de {c}", site["title"], f"Jogos grátis online de {c} - {site['title']}", url, "/assets/style.css", b), encoding="utf-8")
         urls.append(url)
+
+    static_pages = {
+        "sobre": ("Sobre", "A LowPixelByte é um estúdio brasileiro de jogos web. Este portal reúne jogos grátis para jogar no navegador, sem baixar nada."),
+        "privacidade": ("Política de Privacidade", "Este site não coleta contas nem senhas. Estatísticas de visita podem ser coletadas por ferramentas de análise e anúncios (ex.: Google). Você pode bloquear cookies no navegador."),
+        "termos": ("Termos de Uso", "Jogos pertencem aos seus respectivos autores/plataformas. O uso deste portal é gratuito para entretenimento pessoal. Links externos são de responsabilidade dos sites destino."),
+        "contato": ("Contato", "Fale com a LowPixelByte pelo GitHub: https://github.com/lowpixelbyte"),
+    }
+    for slug, (t, txt) in static_pages.items():
+        d = OUT / slug; d.mkdir(parents=True, exist_ok=True)
+        b = f'<main class="wrap"><section class="game-head"><h1>{esc(t)}</h1><p class="desc">{esc(txt)}</p></section></main>'
+        url = f'{base}/{slug}/'
+        (d / "index.html").write_text(page(t, site["title"], txt, url, "/assets/style.css", b), encoding="utf-8")
+        urls.append(url)
+
+    d = OUT / "novos"; d.mkdir(parents=True, exist_ok=True)
+    grid = "".join(card(base, g) for g in sorted(games, key=lambda x: x["date_added"], reverse=True)[:24])
+    b = f'<main class="wrap"><section class="game-head"><h1>Novos jogos</h1></section><section class="grid">{grid}</section></main>'
+    (d / "index.html").write_text(page("Novos Jogos", site["title"], "Jogos lançados recentemente", base + "/novos/", "/assets/style.css", b), encoding="utf-8")
+    urls.append(base + "/novos/")
+
+    d = OUT / "random"; d.mkdir(parents=True, exist_ok=True)
+    links = ",".join(f'"{base}/jogo/{g["slug"]}/"' for g in games)
+    b = f'<main class="wrap"><section class="game-head"><h1>Jogo aleatório...</h1><script>location.replace([{links}][Math.floor(Math.random()*{len(games)})])</script></section></main>'
+    (d / "index.html").write_text(page("Jogo Aleatório", site["title"], "Um jogo aleatório para você", base + "/random/", "/assets/style.css", b), encoding="utf-8")
+    urls.append(base + "/random/")
 
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
         + "".join(f"<url><loc>{esc(u)}</loc></url>" for u in urls) + "</urlset>", encoding="utf-8")
