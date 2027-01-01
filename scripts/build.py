@@ -327,7 +327,7 @@ chips.forEach(b=>b.onclick=()=>{{chips.forEach(x=>x.classList.remove('active'));
 
         for g in games:
             pg_id = g["url"].rstrip("/").split("/")[-1] if "playgama" in g["url"] else ""
-            embed_src = g["embed"] or (f"https://playgama.com/export/game/{pg_id}?clid={PG_CLID}" if pg_id else "")
+            embed_src = "" if g["embed"] == "external" else (g["embed"] or (f"https://playgama.com/export/game/{pg_id}?clid={PG_CLID}" if pg_id else ""))
             poster = f'/covers_webp/{g["slug"]}.jpg' if False else (g.get("cover") or "")
             play = (f'<div class="frame-wrap game-facade" data-src="{esc(embed_src)}" data-title="{esc(g["title"])}">'
                     + (f'<img src="{esc(poster)}" alt="{esc(g["title"])}" loading="eager" decoding="async">' if poster else "")
