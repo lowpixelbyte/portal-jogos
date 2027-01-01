@@ -1,0 +1,19 @@
+{
+  "site": {
+    "title": "Portal de Jogos",
+    "description": "Jogue grátis no navegador: ação, puzzle, terror e aventura, sem baixar nada.",
+    "url": "https://SEU-PROJETO.pages.dev"
+  },
+  "games": [
+    {
+      "slug": "exemplo",
+      "title": "Exemplo",
+      "description": "Primeiro jogo de teste. Apague esta entrada quando os jogos reais entrarem.",
+      "category": "Ação",
+      "tags": ["grátis", "navegador"],
+      "cover": "",
+      "url": "https://example.com",
+      "embed": ""
+    }
+  ]
+}
